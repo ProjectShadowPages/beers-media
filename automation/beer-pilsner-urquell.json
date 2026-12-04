@@ -1,0 +1,90 @@
+{
+ "slug": "pilsner-urquell",
+ "name": "Pilsner Urquell",
+ "short": "Pilsner Urquell",
+ "city": "Plzeň",
+ "country": "Czech Republic",
+ "flag_file": "Flag_of_the_Czech_Republic.svg",
+ "colours": [
+  [
+   236,
+   170,
+   40
+  ],
+  [
+   255,
+   255,
+   255
+  ]
+ ],
+ "accent": [
+  240,
+  180,
+  40
+ ],
+ "cover": {
+  "file": "Pilsner-Urquell-Main-Gate.jpg",
+  "credit": "Photo: David J. Fred / Wikimedia Commons, CC BY-SA 3.0"
+ },
+ "hook": [
+  "THIS TOWN POURED",
+  "*36 BARRELS",
+  "OF BEER AWAY"
+ ],
+ "story": {
+  "head": "Bad beer started a revolution",
+  "body": "In 1838 the people of Pilsen were so unhappy with their beer that 36 barrels were poured out in front of the town hall. The citizens then built a new brewery together and hired the Bavarian brewer Josef Groll."
+ },
+ "profile": [
+  [
+   "BREWERY",
+   "Pilsner Urquell Brewery (Plzeňský Prazdroj)"
+  ],
+  [
+   "ORIGIN",
+   "Plzeň (Pilsen), Czech Republic"
+  ],
+  [
+   "SINCE",
+   "1842"
+  ],
+  [
+   "STYLE",
+   "Pale lager, the original pilsner"
+  ],
+  [
+   "ALCOHOL",
+   "4.4 % ABV"
+  ]
+ ],
+ "facts": [
+  {
+   "big": "1842",
+   "head": "THE FIRST PILSNER EVER",
+   "body": "Groll's first brew was served in 1842. Every pilsner in the world goes back to this beer."
+  },
+  {
+   "big": "URQUELL",
+   "head": "IT MEANS “ORIGINAL SOURCE”",
+   "body": "In 1898 the brewery named its beer Pilsner Urquell, to make clear it was the original."
+  },
+  {
+   "big": "PILS",
+   "head": "WHY GERMAN BEERS SAY “PILS”",
+   "body": "After a legal fight, German brewers such as Bitburg agreed to shorten the name to Pils or to name their own town on the label.",
+   "photo": {
+    "file": "Plzeň, radnice.jpg",
+    "credit": "Photo: Palickap / Wikimedia Commons, CC BY-SA 4.0"
+   }
+  }
+ ],
+ "question": "Did you know “pilsner” simply means “from Pilsen”?",
+ "music": "bombinsound-upbeat-indie-rock-funny-song-641354.mp3",
+ "sources": [
+  "https://www.goethe.de/ins/gb/en/kul/past/eur/erb/21259209.html",
+  "https://beerandbrewing.com/dictionary/Z78QwKUrib/pilsner-urquell/",
+  "https://en.wikipedia.org/wiki/Josef_Groll",
+  "https://en.wikipedia.org/wiki/Pilsner_Urquell"
+ ],
+ "notes": "Some sources date the barrel protest to 1839; Goethe-Institut and Oxford Companion say 1838. ABV 4.4 % per brand."
+}

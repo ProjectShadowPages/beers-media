@@ -1,0 +1,91 @@
+{
+ "slug": "westvleteren-12",
+ "name": "Westvleteren 12",
+ "short": "Westvleteren 12",
+ "city": "Westvleteren",
+ "country": "Belgium",
+ "flag_file": "Flag_of_Belgium.svg",
+ "colours": [
+  [
+   70,
+   35,
+   20
+  ],
+  [
+   255,
+   205,
+   0
+  ]
+ ],
+ "accent": [
+  255,
+  205,
+  0
+ ],
+ "cover": {
+  "file": "Westvleteren 12.jpg",
+  "credit": "Photo: Andreador / Wikimedia Commons, CC BY-SA 3.0"
+ },
+ "hook": [
+  "THIS BEER HAD",
+  "NO LABEL FOR",
+  "*OVER 75 YEARS"
+ ],
+ "story": {
+  "head": "Everything was on the cap",
+  "body": "From 1945 until 2022 the monks' bottles had no paper label. Everything was printed on the cap, and its colour told the three beers apart. Yellow means Westvleteren 12."
+ },
+ "profile": [
+  [
+   "BREWERY",
+   "Trappist Abbey of Saint Sixtus"
+  ],
+  [
+   "ORIGIN",
+   "Westvleteren, Belgium"
+  ],
+  [
+   "BREWED SINCE",
+   "1838"
+  ],
+  [
+   "STYLE",
+   "Dark quadrupel"
+  ],
+  [
+   "ALCOHOL",
+   "10.2 % ABV"
+  ]
+ ],
+ "facts": [
+  {
+   "big": "MONKS",
+   "head": "BREWED BY THE MONKS THEMSELVES",
+   "body": "Trappist monks brew it themselves, inside the abbey walls."
+  },
+  {
+   "big": "NO SHOPS",
+   "head": "NOT SOLD IN SUPERMARKETS",
+   "body": "Most of it is sold at the abbey after an online reservation. The rest goes to the abbey's own café across the road.",
+   "photo": {
+    "file": "Onroerenderfgoed 31588 Westvleteren.jpg",
+    "credit": "Photo: DirkVE / Wikimedia Commons, CC BY-SA 3.0"
+   }
+  },
+  {
+   "big": "#1",
+   "head": "RATED THE WORLD'S BEST BEER",
+   "body": "RateBeer users rated it the best beer in the world several times, first in 2005."
+  }
+ ],
+ "question": "Should more breweries keep their beer this rare?",
+ "music": "jonasblakewood-rock-619938.mp3",
+ "sources": [
+  "https://en.wikipedia.org/wiki/Westvleteren_Brewery",
+  "https://belganewsagency.eu/bottles-of-trappist-westvleteren-to-once-again-receive-labels",
+  "https://theculturetrip.com/europe/belgium/articles/westvleteren-belgiums-most-secretive-brewery",
+  "https://www.tasteatlas.com/brouwerij-westvleteren-trappist-westvleteren-12",
+  "https://www.beertasting.com/en/brewery/westvleteren-abdij-st-sixtus"
+ ],
+ "notes": "Labels returned in August 2022 (Belga). 10.2 % per Wikipedia/abbey; Oxford Companion says 10.5 % (older)."
+}

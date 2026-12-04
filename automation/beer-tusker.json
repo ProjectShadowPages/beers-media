@@ -1,0 +1,86 @@
+{
+ "slug": "tusker",
+ "name": "Tusker Lager",
+ "short": "Tusker",
+ "city": "Nairobi",
+ "country": "Kenya",
+ "flag_file": "Flag_of_Kenya.svg",
+ "colours": [
+  [
+   255,
+   204,
+   0
+  ],
+  [
+   20,
+   20,
+   20
+  ]
+ ],
+ "accent": [
+  255,
+  204,
+  0
+ ],
+ "cover": {
+  "file": "Tusker beer bottle with beer glass, Wikimania 2025 (01).jpg",
+  "credit": "Photo: Bahnfrend / Wikimedia Commons, CC BY-SA 4.0"
+ },
+ "hook": [
+  "THIS BEER IS",
+  "NAMED AFTER",
+  "*AN ELEPHANT"
+ ],
+ "story": {
+  "head": "A beer named in memory",
+  "body": "Brothers George and Charles Hurst founded Kenya Breweries in 1922. A year later George was killed by an elephant while hunting. Charles named the beer Tusker, a word for a big bull elephant with large tusks, in his memory."
+ },
+ "profile": [
+  [
+   "BREWERY",
+   "Kenya Breweries (East African Breweries)"
+  ],
+  [
+   "ORIGIN",
+   "Nairobi, Kenya"
+  ],
+  [
+   "SINCE",
+   "1922"
+  ],
+  [
+   "STYLE",
+   "Pale lager"
+  ],
+  [
+   "ALCOHOL",
+   "4.2 % ABV"
+  ]
+ ],
+ "facts": [
+  {
+   "big": "OX CART",
+   "head": "THE FIRST DELIVERY CAME BY OX CART",
+   "body": "The first ten cases went to Nairobi's Stanley Hotel on a cart pulled by oxen."
+  },
+  {
+   "big": "MY BEER",
+   "head": "“BIA YANGU, NCHI YANGU”",
+   "body": "The slogan is Swahili. It means “My beer, my country”."
+  },
+  {
+   "big": "2",
+   "head": "A PLEDGE FOR TWO ELEPHANTS",
+   "body": "In 2021, ahead of its 100th birthday, Kenya Breweries pledged one million shillings to name and adopt two elephants in Amboseli."
+  }
+ ],
+ "question": "Do you know another beer with a surprising name story?",
+ "music": "kulakovka-dirty-rock-614878.mp3",
+ "sources": [
+  "https://en.wikipedia.org/wiki/Tusker_(African_beer)",
+  "https://www.kenyans.co.ke/news/21226-how-kenyan-tusker-beer-was-named",
+  "https://www.standardmedia.co.ke/evewoman/living/article/2001247340/how-two-farming-brothers-gave-kenya-its-tusker-beer",
+  "https://www.the-star.co.ke/business/2022-08-14-kenyan-brand-that-is-among-100-global-top"
+ ],
+ "notes": "The Star dates the death to 1922, most sources 1923; story says 'a year later'."
+}
