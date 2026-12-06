@@ -3,6 +3,8 @@ Usage: python3 build.py beer-<slug>.json [layout]
 Output: ../media/<slug>/
 """
 import json, os, sys, hashlib, subprocess, random, urllib.parse
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+import variety
 from PIL import Image, ImageDraw, ImageFont, ImageFilter, ImageEnhance
 
 BASE = os.path.dirname(os.path.abspath(__file__))
@@ -18,7 +20,7 @@ def commons(fname, width=1600):
     """Download a Commons file (thumb of given width; PNG for svg)."""
     fname = fname.replace(" ", "_")
     out = os.path.join(CACHE, fname.replace("/", "_") + (".png" if fname.lower().endswith(".svg") else ""))
-    if os.path.exists(out) and os.path.getsize(out) > 1000: return out
+    if os.path.exists(out) and os.path.getsize(out) > 200: return out
     md = hashlib.md5(fname.encode()).hexdigest()
     q = urllib.parse.quote(fname)
     ext = ".png" if fname.lower().endswith(".svg") else ""
@@ -26,7 +28,7 @@ def commons(fname, width=1600):
     urls.append(f"https://upload.wikimedia.org/wikipedia/commons/{md[0]}/{md[:2]}/{q}")
     for u in urls:
         r = subprocess.run(["curl", "-s", "-f", "-L", "--max-time", "40", "--retry", "1", "--retry-delay", "5", "-A", UA, "-o", out, u])
-        if r.returncode == 0 and os.path.getsize(out) > 1000: return out
+        if r.returncode == 0 and os.path.getsize(out) > 200: return out
     raise SystemExit("download failed: " + fname)
 
 def cover_crop(im, w, h):
@@ -83,6 +85,7 @@ class Club:
         self.crest = Image.open(commons(self.c["logo"]["file"], 600)).convert("RGBA") if self.c.get("logo") else None
         self.cover = Image.open(commons(self.c["cover"]["file"])).convert("RGB")
         self.layout = layout or "A"
+        self.style = variety.style_for(self.c, ['A new beer story every day', 'One beer story. Every day.', 'Tomorrow: another beer story', 'Every day a different beer story'])
 
     def flag_img(self, h):
         f = self.flag.resize((round(self.flag.width * h / self.flag.height), h), Image.LANCZOS)
@@ -102,7 +105,7 @@ class Club:
         self.paste_logo(im, m, m, 150 if not short else 170)
         fl = self.flag_img(70 if not short else 80); im.paste(fl, (W - m - fl.width, m + 30))
         f = font("ExtraBold", 104 if not short else 116)
-        lines = self.c["hook"]; y = H * 0.50 - len(lines) * f.size * 1.08 / 2
+        lines = self.c["hook"]; y = H * self.style["hook_y"] - len(lines) * f.size * 1.08 / 2
         for l in lines:
             col = YELLOW if l.startswith("*") else WHITE; l = l.lstrip("*")
             while d.textlength(l, font=f) > W - 80: f = font("ExtraBold", f.size - 4)
@@ -124,10 +127,7 @@ class Club:
 
     def slide_profile(self, W, H, short=False):
         im = Image.new("RGB", (W, H), BLACK); d = ImageDraw.Draw(im)
-        d.rectangle([0, 0, W, 14], fill=self.acc)
-        m = 90 if short else 40
-        self.paste_logo(im, m, m + 10, 120)
-        fl = self.flag_img(70); im.paste(fl, (W - m - fl.width, m + 35))
+        variety.header(self, im, W, short, self.style["header"])
         y = 230 if not short else 260
         y = text_block(d, 60, y, self.c["name"].upper(), font("ExtraBold", 70 if not short else 84), WHITE, W - 120, lh=1.1) + 20
         colour_bar(d, 60, y, W - 120, 40, self.c["colours"]); y += 90
@@ -144,6 +144,9 @@ class Club:
         return im
 
     def slide_fact(self, W, H, i, short=False):
+        return variety.slide_fact(self, W, H, i, short)
+
+    def slide_fact_old(self, W, H, i, short=False):
         fct = self.c["facts"][i]
         if fct.get("photo"):
             im = Image.open(commons(fct["photo"]["file"])).convert("RGB")
@@ -177,6 +180,9 @@ class Club:
         return im
 
     def slide_story(self, W, H, short=False):
+        return variety.slide_story(self, W, H, short)
+
+    def slide_story_old(self, W, H, short=False):
         st = self.c["story"]
         im = cover_crop(self.cover, W, H).filter(ImageFilter.GaussianBlur(14))
         im = ImageEnhance.Brightness(im).enhance(0.25); d = ImageDraw.Draw(im)
@@ -198,7 +204,7 @@ class Club:
         s = 420 if not short else 560; self.paste_logo(im, (W - s) // 2, int(H * 0.16), s)
         y = int(H * 0.16) + s + 80
         y = text_block(d, 0, y, self.c["question"], font("ExtraBold", 70 if not short else 84), WHITE, W - 140, lh=1.15, center_w=W) + 50
-        t = "A new beer story every day"; f = font("Bold", 44 if not short else 56)
+        t = self.style["tagline"]; f = font("Bold", 44 if not short else 56)
         d.text(((W - d.textlength(t, font=f)) / 2, y), t, font=f, fill=self.acc)
         responsible(d, W, y + f.size + 60, 34 if not short else 40)
         return im
@@ -214,6 +220,9 @@ class Club:
         return paths
 
     def short(self):
+        return variety.short(self, MUSIC)
+
+    def short_old(self):
         W, H = 1080, 1920
         frames = [(self.slide_cover(W, H, True), 3.5), (self.slide_story(W, H, True), 7.5), (self.slide_profile(W, H, True), 7.0)]
         for i in range(len(self.c["facts"])):

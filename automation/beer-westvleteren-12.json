@@ -87,5 +87,23 @@
   "https://www.tasteatlas.com/brouwerij-westvleteren-trappist-westvleteren-12",
   "https://www.beertasting.com/en/brewery/westvleteren-abdij-st-sixtus"
  ],
- "notes": "Labels returned in August 2022 (Belga). 10.2 % per Wikipedia/abbey; Oxford Companion says 10.5 % (older)."
+ "notes": "Labels returned in August 2022 (Belga). 10.2 % per Wikipedia/abbey; Oxford Companion says 10.5 % (older).",
+ "style": {
+  "bg": "panel",
+  "align": "left",
+  "header": "logo-left",
+  "order": "facts-first",
+  "motion": "out",
+  "hook_y": 0.46,
+  "pace": 1.08,
+  "big_first": true,
+  "trans": [
+   "circleopen",
+   "fade",
+   "slideup"
+  ],
+  "nfacts": 3,
+  "fact_order": "middle-first",
+  "seed": 1014
+ }
 }

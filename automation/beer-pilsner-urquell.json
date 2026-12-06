@@ -86,5 +86,23 @@
   "https://en.wikipedia.org/wiki/Josef_Groll",
   "https://en.wikipedia.org/wiki/Pilsner_Urquell"
  ],
- "notes": "Some sources date the barrel protest to 1839; Goethe-Institut and Oxford Companion say 1838. ABV 4.4 % per brand."
+ "notes": "Some sources date the barrel protest to 1839; Goethe-Institut and Oxford Companion say 1838. ABV 4.4 % per brand.",
+ "style": {
+  "bg": "split",
+  "align": "center",
+  "header": "logo-left",
+  "order": "profile-first",
+  "motion": "panr",
+  "hook_y": 0.5,
+  "pace": 0.92,
+  "big_first": true,
+  "trans": [
+   "smoothup",
+   "fadeblack",
+   "wipeleft"
+  ],
+  "nfacts": 3,
+  "fact_order": "reverse",
+  "seed": 1007
+ }
 }

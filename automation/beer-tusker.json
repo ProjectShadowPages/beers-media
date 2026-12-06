@@ -82,5 +82,23 @@
   "https://www.standardmedia.co.ke/evewoman/living/article/2001247340/how-two-farming-brothers-gave-kenya-its-tusker-beer",
   "https://www.the-star.co.ke/business/2022-08-14-kenyan-brand-that-is-among-100-global-top"
  ],
- "notes": "The Star dates the death to 1922, most sources 1923; story says 'a year later'."
+ "notes": "The Star dates the death to 1922, most sources 1923; story says 'a year later'.",
+ "style": {
+  "bg": "blur",
+  "align": "left",
+  "header": "logo-right",
+  "order": "facts-first",
+  "motion": "panl",
+  "hook_y": 0.4,
+  "pace": 0.96,
+  "big_first": false,
+  "trans": [
+   "dissolve",
+   "smoothleft",
+   "fadeblack"
+  ],
+  "nfacts": 3,
+  "fact_order": "as-is",
+  "seed": 1021
+ }
 }
