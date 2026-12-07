@@ -66,7 +66,11 @@ for c in calls:
 # alt texts for image posts
 SUBJ = {"pilsner-urquell": "the main gate of the Pilsner Urquell brewery in Plzeň",
         "westvleteren-12": "a bottle of Westvleteren 12",
-        "tusker": "a bottle of Tusker beer next to a glass"}
+        "tusker": "a bottle of Tusker beer next to a glass",
+        "bavaria-00": "a can and a glass of Bavaria 0.0% alcohol-free beer",
+        "schlenkerla": "the half-timbered Schlenkerla tavern in Bamberg",
+        "tsingtao": "an illuminated display inside the Tsingtao Brewery Museum in Qingdao",
+        "guinness": "the St James's Gate Brewery buildings in Dublin"}
 RESP = "Enjoy responsibly · Legal drinking age only."
 def alts(slug):
     d = json.load(open(f"beer-{slug}.json", encoding="utf-8"))
