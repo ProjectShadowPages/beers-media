@@ -1,0 +1,6 @@
+
+# licensed audio: not for redistribution
+music/
+music-yt/
+*-short-yt.mp4
+__pycache__/
