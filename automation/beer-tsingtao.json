@@ -1,0 +1,107 @@
+{
+ "slug": "tsingtao",
+ "name": "Tsingtao",
+ "short": "Tsingtao",
+ "city": "Qingdao",
+ "country": "China",
+ "flag_file": "Flag_of_the_People's_Republic_of_China.svg",
+ "colours": [
+  [
+   0,
+   120,
+   70
+  ],
+  [
+   200,
+   30,
+   40
+  ]
+ ],
+ "accent": [
+  40,
+  190,
+  110
+ ],
+ "cover": {
+  "file": "Tsingtao Brewery Museum 20091001.jpg",
+  "credit": "Photo: Matthew Summerton / Wikimedia Commons, CC BY-SA 3.0"
+ },
+ "hook": [
+  "CHINA'S BEST-KNOWN",
+  "BEER WAS STARTED",
+  "*BY GERMANS"
+ ],
+ "story": {
+  "head": "A brewery for homesick settlers",
+  "body": "In 1903 German and British merchants founded the Germania brewery in Qingdao, then a territory leased to Germany. It brewed German-style lager, mostly for Europeans. In 1916 it was sold to a Japanese brewery."
+ },
+ "profile": [
+  [
+   "BREWERY",
+   "Tsingtao Brewery"
+  ],
+  [
+   "ORIGIN",
+   "Qingdao, China"
+  ],
+  [
+   "SINCE",
+   "1903"
+  ],
+  [
+   "STYLE",
+   "Pale lager"
+  ],
+  [
+   "ALCOHOL",
+   "4.7 % ABV"
+  ]
+ ],
+ "facts": [
+  {
+   "big": "BAGS",
+   "head": "BEER IN A PLASTIC BAG",
+   "body": "In Qingdao some locals buy fresh draught beer by weight and carry it home in plastic bags."
+  },
+  {
+   "big": "1991",
+   "head": "A FESTIVAL FOR THE CITY",
+   "body": "The Qingdao International Beer Festival has been held since 1991.",
+   "photo": {
+    "file": "Qingdao International Beer City.jpg",
+    "credit": "Photo: B.wilson / Wikimedia Commons, CC0"
+   }
+  },
+  {
+   "big": "LAOSHAN",
+   "head": "WATER FROM A MOUNTAIN",
+   "body": "The brewery in Qingdao uses spring water from Laoshan, a mountain known in China for its pure water."
+  }
+ ],
+ "question": "Did you know Tsingtao began as a German brewery?",
+ "sources": [
+  "https://en.wikipedia.org/wiki/Tsingtao_Brewery",
+  "https://thechinaproject.com/2021/12/22/the-birth-of-chinas-most-famous-beer/",
+  "https://www.theworldofchinese.com/post/tsingtao-chinas-king-of-beers/",
+  "https://www.travelchinaguide.com/tsingtao-beer.htm",
+  "https://radii.co/?p=17343"
+ ],
+ "style": {
+  "bg": "blur",
+  "align": "left",
+  "header": "logo-left",
+  "order": "facts-first",
+  "motion": "out",
+  "hook_y": 0.4,
+  "pace": 0.92,
+  "big_first": true,
+  "trans": [
+   "circleopen",
+   "fade",
+   "slideup"
+  ],
+  "nfacts": 3,
+  "fact_order": "as-is",
+  "seed": 1042
+ }
+}

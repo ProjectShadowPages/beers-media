@@ -1,0 +1,108 @@
+{
+ "slug": "bavaria-00",
+ "name": "Bavaria 0.0%",
+ "short": "Bavaria 0.0",
+ "city": "Lieshout",
+ "country": "Netherlands",
+ "flag_file": "Flag_of_the_Netherlands.svg",
+ "colours": [
+  [
+   0,
+   70,
+   150
+  ],
+  [
+   255,
+   255,
+   255
+  ]
+ ],
+ "accent": [
+  90,
+  170,
+  255
+ ],
+ "cover": {
+  "file": "Bavaria 0.0%.jpg",
+  "credit": "Photo: Grasmat / Wikimedia Commons, CC BY-SA 4.0"
+ },
+ "hook": [
+  "THIS DUTCH",
+  "BEER IS CALLED",
+  "*BAVARIA"
+ ],
+ "story": {
+  "head": "A name from a brewing method",
+  "body": "In 1925 the Swinkels family brewery in Lieshout switched from Dutch ales to lager brewed the Bavarian way. Its beer got a new name: Bavaria. Decades later Bavarian brewers challenged the name in court, but the Dutch brewery was allowed to keep it."
+ },
+ "profile": [
+  [
+   "BREWERY",
+   "Bavaria brewery (Royal Swinkels)"
+  ],
+  [
+   "ORIGIN",
+   "Lieshout, Netherlands"
+  ],
+  [
+   "SINCE",
+   "1719"
+  ],
+  [
+   "STYLE",
+   "Alcohol-free lager"
+  ],
+  [
+   "ALCOHOL",
+   "0.0 % ABV"
+  ]
+ ],
+ "facts": [
+  {
+   "big": "1978",
+   "head": "ALCOHOL-FREE SINCE 1978",
+   "body": "That year Bavaria exported its first alcohol-free beer to the Middle East."
+  },
+  {
+   "big": "1764",
+   "head": "ONE FAMILY SINCE 1764",
+   "body": "The brewery De Kerkdijk was first mentioned in 1719. A daughter of the brewing family married a Swinkels, and their descendants took over in 1764.",
+   "photo": {
+    "file": "Brouwerij Bavaria 1925.jpg",
+    "credit": "Photo: unknown author, 1925 / Wikimedia Commons, public domain"
+   }
+  },
+  {
+   "big": "130",
+   "head": "SOLD IN 130 COUNTRIES",
+   "body": "About two thirds of the beer brewed in Lieshout goes abroad."
+  }
+ ],
+ "question": "Have you ever tried an alcohol-free beer?",
+ "sources": [
+  "https://royalswinkels.com/en/portfolio/malthouses-and-breweries/brewery-bavaria",
+  "https://royalswinkels.com/en/about/history",
+  "https://www.landvandepeel.nl/en/region/laarbeek/nature-in-laarbeek/lieshout",
+  "https://brauwelt.com/en/international-report/europe-russia/625333-bayern-vs-bavaria-625333",
+  "https://brauwelt.com/en/international-report/europe-russia/624833-dutch-brewery-allowed-to-continue-selling-bavaria-beer-624833",
+  "https://en.wikipedia.org/wiki/Royal_Swinkels"
+ ],
+ "style": {
+  "bg": "split",
+  "align": "center",
+  "header": "logo-right",
+  "order": "profile-first",
+  "motion": "in",
+  "hook_y": 0.5,
+  "pace": 1.04,
+  "big_first": false,
+  "trans": [
+   "fade",
+   "slideleft",
+   "dissolve"
+  ],
+  "nfacts": 3,
+  "fact_order": "reverse",
+  "seed": 1028
+ }
+}

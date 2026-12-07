@@ -1,0 +1,109 @@
+{
+ "slug": "guinness",
+ "name": "Guinness",
+ "short": "Guinness",
+ "city": "Dublin",
+ "country": "Ireland",
+ "flag_file": "Flag_of_Ireland.svg",
+ "colours": [
+  [
+   20,
+   20,
+   20
+  ],
+  [
+   210,
+   180,
+   110
+  ]
+ ],
+ "accent": [
+  215,
+  180,
+  100
+ ],
+ "cover": {
+  "file": "Guinness St. James's Gate Brewery, Dublin - geograph.org.uk - 2584707.jpg",
+  "credit": "Photo: L S Wilson / Wikimedia Commons, CC BY-SA 2.0"
+ },
+ "hook": [
+  "THIS BREWERY",
+  "SIGNED A",
+  "*9,000-YEAR LEASE"
+ ],
+ "story": {
+  "head": "A lease for 9,000 years",
+  "body": "On 31 December 1759, Arthur Guinness, then 34, leased a disused brewery at St James's Gate in Dublin. The rent was £45 a year, for 9,000 years. The company later bought the site, so the lease no longer applies."
+ },
+ "profile": [
+  [
+   "BREWERY",
+   "St James's Gate Brewery"
+  ],
+  [
+   "ORIGIN",
+   "Dublin, Ireland"
+  ],
+  [
+   "SINCE",
+   "1759"
+  ],
+  [
+   "STYLE",
+   "Irish dry stout"
+  ],
+  [
+   "ALCOHOL",
+   "4.2 % ABV (Guinness Draught)"
+  ]
+ ],
+ "facts": [
+  {
+   "big": "HARP",
+   "head": "THE HARP FACES RIGHT",
+   "body": "The harp has been on the label since 1862 and a trademark since 1876. Ireland's state harp faces the other way."
+  },
+  {
+   "big": "1955",
+   "head": "A RECORD BOOK FROM AN ARGUMENT",
+   "body": "On a shoot in 1951, Guinness boss Sir Hugh Beaver could not find out which game bird was Europe's fastest. So Guinness made a book of records, first published in 1955."
+  },
+  {
+   "big": "1880s",
+   "head": "THE BIGGEST BREWERY IN THE WORLD",
+   "body": "By the 1880s St James's Gate was the largest brewery in the world.",
+   "photo": {
+    "file": "Guinness St. James's Gate Brewery, Dublin - geograph.org.uk - 2584730.jpg",
+    "credit": "Photo: L S Wilson / Wikimedia Commons, CC BY-SA 2.0"
+   }
+  }
+ ],
+ "question": "Would you sign a contract for 9,000 years?",
+ "sources": [
+  "https://www.guinness-storehouse.com/en/discover/story-of-guinness",
+  "https://www.irishtimes.com/business/st-james-s-gate-a-brief-history-1.1308346",
+  "https://en.wikipedia.org/wiki/Guinness_Brewery",
+  "https://en.wikipedia.org/wiki/Guinness",
+  "https://www.history.com/articles/guinness-brewery-history-facts",
+  "https://en.wikipedia.org/wiki/Guinness_World_Records",
+  "https://guinnessworldrecords.com/news/2022/9/why-was-the-guinness-world-records-book-first-published-714607"
+ ],
+ "style": {
+  "bg": "split",
+  "align": "left",
+  "header": "logo-right",
+  "order": "facts-first",
+  "motion": "panl",
+  "hook_y": 0.5,
+  "pace": 1.08,
+  "big_first": true,
+  "trans": [
+   "dissolve",
+   "smoothleft",
+   "fadeblack"
+  ],
+  "nfacts": 3,
+  "fact_order": "reverse",
+  "seed": 1049
+ }
+}

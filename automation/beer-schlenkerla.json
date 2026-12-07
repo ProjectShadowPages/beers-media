@@ -1,0 +1,107 @@
+{
+ "slug": "schlenkerla",
+ "name": "Aecht Schlenkerla Rauchbier",
+ "short": "Schlenkerla",
+ "city": "Bamberg",
+ "country": "Germany",
+ "flag_file": "Flag_of_Germany.svg",
+ "colours": [
+  [
+   120,
+   30,
+   20
+  ],
+  [
+   20,
+   20,
+   20
+  ]
+ ],
+ "accent": [
+  230,
+  90,
+  50
+ ],
+ "cover": {
+  "file": "Bamberg-Schlenkerla-P8257314.jpg",
+  "credit": "Photo: ermell / Wikimedia Commons, CC BY-SA 4.0"
+ },
+ "hook": [
+  "THIS BEER",
+  "TASTES OF",
+  "*SMOKE"
+ ],
+ "story": {
+  "head": "A tavern named after a walk",
+  "body": "The tavern below Bamberg Cathedral was first mentioned in 1405. Locals called it Schlenkerla after a brewer who swung his arms as he walked. The name stuck, and the same family now runs it in its sixth generation."
+ },
+ "profile": [
+  [
+   "BREWERY",
+   "Heller-Trum (Schlenkerla)"
+  ],
+  [
+   "ORIGIN",
+   "Bamberg, Germany"
+  ],
+  [
+   "FIRST MENTIONED",
+   "1405"
+  ],
+  [
+   "STYLE",
+   "Smoked Märzen (Rauchbier)"
+  ],
+  [
+   "ALCOHOL",
+   "5.1 % ABV"
+  ]
+ ],
+ "facts": [
+  {
+   "big": "BEECH",
+   "head": "MALT DRIED OVER A WOOD FIRE",
+   "body": "The malt is dried over an open fire of beechwood logs. That gives the beer its smoky taste, often compared to bacon.",
+   "photo": {
+    "file": "Aecht Schlenkerla Rauchbier Märzen Flasche und Glas.jpg",
+    "credit": "Photo: Felix Stember / Wikimedia Commons, CC BY-SA 3.0"
+   }
+  },
+  {
+   "big": "2",
+   "head": "ONE OF THE LAST TWO",
+   "body": "Schlenkerla and Spezial are the last breweries in Bamberg still making smoked beer the traditional way."
+  },
+  {
+   "big": "CASK",
+   "head": "STRAIGHT FROM THE WOODEN BARREL",
+   "body": "In the tavern the Märzen is tapped all year round from wooden barrels."
+  }
+ ],
+ "question": "Did you know that for centuries most beer tasted a little smoky?",
+ "sources": [
+  "https://en.wikipedia.org/wiki/Schlenkerla",
+  "https://www.beerandbrewing.com/dictionary/ofHkZQFzzo",
+  "https://www.schlenkerla.de/rauchbier/sorten/sortene.html",
+  "https://www.hopculture.com/?p=33357",
+  "https://en.bamberg.info/poi/historischer_brauereiausschank-5200/"
+ ],
+ "style": {
+  "bg": "panel",
+  "align": "center",
+  "header": "logo-left",
+  "order": "profile-first",
+  "motion": "panr",
+  "hook_y": 0.46,
+  "pace": 1.0,
+  "big_first": false,
+  "trans": [
+   "smoothup",
+   "fadeblack",
+   "wipeleft"
+  ],
+  "nfacts": 3,
+  "fact_order": "middle-first",
+  "seed": 1035
+ }
+}
