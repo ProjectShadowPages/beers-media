@@ -33,7 +33,7 @@
  ],
  "story": {
   "head": "A name from a brewing method",
-  "body": "In 1925 the Swinkels family brewery in Lieshout switched from Dutch ales to lager brewed the Bavarian way. Its beer got a new name: Bavaria. Decades later Bavarian brewers challenged the name in court, but the Dutch brewery was allowed to keep it."
+  "body": "In 1925 the Swinkels family brewery in Lieshout switched to bottom-fermented lager brewed the Bavarian way. Its beer got a new name: Bavaria. Decades later Bavarian brewers challenged the name in court, but the Dutch brewery was allowed to keep it."
  },
  "profile": [
   [
@@ -65,17 +65,17 @@
   },
   {
    "big": "1764",
-   "head": "ONE FAMILY SINCE 1764",
-   "body": "The brewery De Kerkdijk was first mentioned in 1719. A daughter of the brewing family married a Swinkels, and their descendants took over in 1764.",
+   "head": "THE SWINKELS NAME SINCE 1764",
+   "body": "The brewery De Kerkdijk was first mentioned in 1719. In 1764 a daughter of the brewing family married Ambrosius Swinkels, and the brewery has stayed in the family ever since.",
    "photo": {
     "file": "Brouwerij Bavaria 1925.jpg",
     "credit": "Photo: unknown author, 1925 / Wikimedia Commons, public domain"
    }
   },
   {
-   "big": "130",
-   "head": "SOLD IN 130 COUNTRIES",
-   "body": "About two thirds of the beer brewed in Lieshout goes abroad."
+   "big": "130+",
+   "head": "SOLD IN MORE THAN 130 COUNTRIES",
+   "body": "Bavaria is exported to more than 130 countries."
   }
  ],
  "question": "Have you ever tried an alcohol-free beer?",

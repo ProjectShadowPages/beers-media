@@ -28,8 +28,8 @@
  },
  "hook": [
   "CHINA'S BEST-KNOWN",
-  "BEER WAS STARTED",
-  "*BY GERMANS"
+  "BEER HAS",
+  "*GERMAN ROOTS"
  ],
  "story": {
   "head": "A brewery for homesick settlers",
@@ -54,7 +54,7 @@
   ],
   [
    "ALCOHOL",
-   "4.7 % ABV"
+   "4.7 % ABV (export lager)"
   ]
  ],
  "facts": [
@@ -66,11 +66,7 @@
   {
    "big": "1991",
    "head": "A FESTIVAL FOR THE CITY",
-   "body": "The Qingdao International Beer Festival has been held since 1991.",
-   "photo": {
-    "file": "Qingdao International Beer City.jpg",
-    "credit": "Photo: B.wilson / Wikimedia Commons, CC0"
-   }
+   "body": "The Qingdao International Beer Festival has been held since 1991."
   },
   {
    "big": "LAOSHAN",
@@ -78,7 +74,7 @@
    "body": "The brewery in Qingdao uses spring water from Laoshan, a mountain known in China for its pure water."
   }
  ],
- "question": "Did you know Tsingtao began as a German brewery?",
+ "question": "Did you know Tsingtao has German roots?",
  "sources": [
   "https://en.wikipedia.org/wiki/Tsingtao_Brewery",
   "https://thechinaproject.com/2021/12/22/the-birth-of-chinas-most-famous-beer/",
