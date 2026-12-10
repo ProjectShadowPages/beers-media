@@ -12,7 +12,7 @@ ROOT = os.path.dirname(BASE)
 UA = "beers-media/1.0 (projectshadowpages@gmail.com)"
 WHITE, BLACK, YELLOW = (255, 255, 255), (0, 0, 0), (255, 214, 0)
 CACHE = os.path.join(BASE, "cache"); os.makedirs(CACHE, exist_ok=True)
-MUSIC = os.path.join(ROOT, "music")  # own tracks (Pixabay, see music/LICENSES.md)
+MUSIC = os.path.join(ROOT, "own-music")  # own generated tracks only, no third-party music
 
 def font(w, s): return ImageFont.truetype(os.path.join(BASE, "fonts", f"Inter-{w}.otf"), s)
 
