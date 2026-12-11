@@ -1,0 +1,108 @@
+{
+ "slug": "quilmes",
+ "name": "Quilmes Clásica",
+ "short": "Quilmes",
+ "city": "Quilmes",
+ "country": "Argentina",
+ "flag_file": "Flag_of_Argentina.svg",
+ "colours": [
+  [
+   116,
+   172,
+   223
+  ],
+  [
+   255,
+   255,
+   255
+  ]
+ ],
+ "accent": [
+  116,
+  172,
+  223
+ ],
+ "cover": {
+  "file": "Quilmes Clasica Lata.jpg",
+  "credit": "Photo: Flipwared / Wikimedia Commons, CC BY-SA 4.0"
+ },
+ "hook": [
+  "THIS BEER WEARS",
+  "THE COLOURS OF",
+  "*ARGENTINA'S FLAG"
+ ],
+ "story": {
+  "head": "A German brewer's town beer",
+  "body": "German immigrant Otto Bemberg founded the brewery in the town of Quilmes, near Buenos Aires. It opened in 1890; some company histories date the business to 1888. Its light blue and white label takes the colours of the Argentine flag."
+ },
+ "profile": [
+  [
+   "BREWERY",
+   "Cervecería y Maltería Quilmes"
+  ],
+  [
+   "ORIGIN",
+   "Quilmes, Buenos Aires, Argentina"
+  ],
+  [
+   "BREWED SINCE",
+   "1890"
+  ],
+  [
+   "STYLE",
+   "Pale lager"
+  ],
+  [
+   "ALCOHOL",
+   "4.9 % ABV"
+  ]
+ ],
+ "facts": [
+  {
+   "big": "1918",
+   "head": "A HOSPITAL FUNDED BY THE BREWERY",
+   "body": "In 1918 the company donated money to build the hospital in Quilmes.",
+   "photo": {
+    "file": "Fabrica de cerveza quilmes 1900.jpg",
+    "credit": "Photo: unknown author / Wikimedia Commons, public domain"
+   }
+  },
+  {
+   "big": "PERÓN",
+   "head": "TAKEN BY THE STATE, THEN RETURNED",
+   "body": "Under Juan Perón the state took over the Bemberg family's companies, including the brewery. They were returned to the family in the late 1950s. Sources differ on the exact years."
+  },
+  {
+   "big": "1993",
+   "head": "ARGENTINA'S FIRST ALCOHOL-FREE BEER",
+   "body": "In 1993 the company launched Liberty, Argentina's first alcohol-free beer."
+  }
+ ],
+ "question": "Do you know another beer named after its home town?",
+ "music": "own-01-warm.mp3",
+ "sources": [
+  "https://en.wikipedia.org/wiki/Cerveza_Quilmes",
+  "https://company-histories.com/Quilmes-Industrial-QUINSA-SA-Company-History.html",
+  "https://en.wikipedia.org/wiki/Otto_Bemberg",
+  "https://en.wikipedia.org/wiki/Beer_in_Argentina"
+ ],
+ "notes": "Founding 1888 (company in Paris) vs 1890 (brewery in Quilmes) – both mentioned, marked.",
+ "style": {
+  "bg": "blur",
+  "align": "center",
+  "header": "logo-left",
+  "order": "profile-first",
+  "motion": "panr",
+  "hook_y": 0.4,
+  "pace": 1.04,
+  "big_first": false,
+  "trans": [
+   "smoothup",
+   "fadeblack",
+   "wipeleft"
+  ],
+  "nfacts": 3,
+  "fact_order": "as-is",
+  "seed": 1063
+ }
+}

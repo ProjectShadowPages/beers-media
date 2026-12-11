@@ -1,0 +1,108 @@
+{
+ "slug": "castle-lager",
+ "name": "Castle Lager",
+ "short": "Castle",
+ "city": "Johannesburg",
+ "country": "South Africa",
+ "flag_file": "Flag_of_South_Africa.svg",
+ "colours": [
+  [
+   180,
+   20,
+   30
+  ],
+  [
+   230,
+   190,
+   90
+  ]
+ ],
+ "accent": [
+  230,
+  190,
+  90
+ ],
+ "cover": {
+  "file": "Castle Lager.jpg",
+  "credit": "Photo: Ossewa / Wikimedia Commons, CC BY 4.0"
+ },
+ "hook": [
+  "THIS BEER WAS",
+  "FIRST BREWED FOR",
+  "*GOLD DIGGERS"
+ ],
+ "story": {
+  "head": "Beer for the gold rush",
+  "body": "Charles Glass came to South Africa in the 1880s, as the Witwatersrand gold rush was building Johannesburg. His Castle Brewery sold beer to the miners. Castle Lager followed in 1895, the year South African Breweries was founded."
+ },
+ "profile": [
+  [
+   "BREWERY",
+   "South African Breweries"
+  ],
+  [
+   "ORIGIN",
+   "Johannesburg, South Africa"
+  ],
+  [
+   "BREWED SINCE",
+   "1895"
+  ],
+  [
+   "STYLE",
+   "Pale lager"
+  ],
+  [
+   "ALCOHOL",
+   "5 % ABV"
+  ]
+ ],
+ "facts": [
+  {
+   "big": "LISA",
+   "head": "THE WOMAN BEHIND THE BREWER?",
+   "body": "Historian Anne Kelk Mager argues that his wife, Lisa Glass, was mainly responsible for creating Castle. The story is disputed.",
+   "photo": {
+    "file": "Castle Lager sign.jpg",
+    "credit": "Photo: Ossewa / Wikimedia Commons, CC BY-SA 4.0"
+   }
+  },
+  {
+   "big": "1897",
+   "head": "ON THE STOCK EXCHANGE",
+   "body": "South African Breweries was listed on the Johannesburg Stock Exchange in 1897."
+  },
+  {
+   "big": "2016",
+   "head": "NOW PART OF A GLOBAL GROUP",
+   "body": "Since 2016 South African Breweries has belonged to AB InBev."
+  }
+ ],
+ "question": "Do you know who really founded your favourite brewery?",
+ "music": "own-05-upbeat.mp3",
+ "sources": [
+  "https://en.wikipedia.org/wiki/Castle_Brewery",
+  "https://dailyinvestor.com/south-africa/61688/the-man-behind-castle-lager/",
+  "https://www.sab.co.za/about-us/our-heritage",
+  "https://en.wikipedia.org/wiki/South_African_Breweries"
+ ],
+ "notes": "Wikipedia: founding by Charles Glass 1894 is 'company-endorsed legend'; Mager credits Lisa Glass – marked as disputed.",
+ "style": {
+  "bg": "panel",
+  "align": "left",
+  "header": "logo-right",
+  "order": "facts-first",
+  "motion": "panl",
+  "hook_y": 0.46,
+  "pace": 0.92,
+  "big_first": false,
+  "trans": [
+   "dissolve",
+   "smoothleft",
+   "fadeblack"
+  ],
+  "nfacts": 3,
+  "fact_order": "middle-first",
+  "seed": 1077
+ }
+}

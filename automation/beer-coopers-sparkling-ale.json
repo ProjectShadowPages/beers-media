@@ -1,0 +1,103 @@
+{
+ "slug": "coopers-sparkling-ale",
+ "name": "Coopers Sparkling Ale",
+ "short": "Coopers",
+ "city": "Adelaide",
+ "country": "Australia",
+ "flag_file": "Flag_of_Australia.svg",
+ "colours": [
+  [
+   200,
+   30,
+   40
+  ],
+  [
+   240,
+   225,
+   190
+  ]
+ ],
+ "accent": [
+  240,
+  200,
+  90
+ ],
+ "cover": {
+  "file": "Coopers brewery brewhouse.jpg",
+  "credit": "Photo: Marcus Wong / Wikimedia Commons, CC BY-SA 3.0"
+ },
+ "hook": [
+  "THIS BEER IS",
+  "MEANT TO BE",
+  "*CLOUDY"
+ ],
+ "story": {
+  "head": "A first brew at home",
+  "body": "Thomas Cooper sailed from Yorkshire to Adelaide in 1852 and worked as a cobbler, stonemason and dairyman. On 13 May 1862 he recorded his first brew at home, made, the family says, as a tonic for his sick wife Ann."
+ },
+ "profile": [
+  [
+   "BREWERY",
+   "Coopers Brewery"
+  ],
+  [
+   "ORIGIN",
+   "Adelaide, South Australia"
+  ],
+  [
+   "BREWED SINCE",
+   "1862"
+  ],
+  [
+   "STYLE",
+   "Sparkling ale"
+  ],
+  [
+   "ALCOHOL",
+   "5.8 % ABV"
+  ]
+ ],
+ "facts": [
+  {
+   "big": "ROLL",
+   "head": "THE YEAST STAYS IN THE BOTTLE",
+   "body": "A second fermentation in the bottle leaves yeast at the bottom. Some people roll the bottle to mix it in, others pour it off."
+  },
+  {
+   "big": "6",
+   "head": "SIX GENERATIONS OF ONE FAMILY",
+   "body": "The Cooper family still owns the brewery. It is the largest Australian-owned brewery."
+  },
+  {
+   "big": "93.4 %",
+   "head": "A TAKEOVER BLOCKED",
+   "body": "In 2005 holders of 93.4 % of the shares voted to remove Lion Nathan's special purchase rights, blocking its takeover bid."
+  }
+ ],
+ "question": "Do you know a family brewery that is older than 150 years?",
+ "music": "own-07-rock.mp3",
+ "sources": [
+  "https://en.wikipedia.org/wiki/Coopers_Brewery",
+  "https://coopers.com.au/pages/thomas-cooper",
+  "https://sahistoryhub.history.sa.gov.au/organisation/coopers-brewery/"
+ ],
+ "notes": "'Tonic for his sick wife' is the family/company account, worded as such.",
+ "style": {
+  "bg": "blur",
+  "align": "center",
+  "header": "logo-right",
+  "order": "profile-first",
+  "motion": "in",
+  "hook_y": 0.4,
+  "pace": 1.08,
+  "big_first": true,
+  "trans": [
+   "fade",
+   "slideleft",
+   "dissolve"
+  ],
+  "nfacts": 3,
+  "fact_order": "as-is",
+  "seed": 1084
+ }
+}

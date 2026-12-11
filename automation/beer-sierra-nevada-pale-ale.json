@@ -1,0 +1,108 @@
+{
+ "slug": "sierra-nevada-pale-ale",
+ "name": "Sierra Nevada Pale Ale",
+ "short": "Sierra Nevada",
+ "city": "Chico",
+ "country": "USA",
+ "flag_file": "Flag_of_the_United_States.svg",
+ "colours": [
+  [
+   20,
+   90,
+   60
+  ],
+  [
+   240,
+   235,
+   220
+  ]
+ ],
+ "accent": [
+  120,
+  200,
+  120
+ ],
+ "cover": {
+  "file": "Sierra Nevada Brewery, Chico, during blue hour.jpg",
+  "credit": "Photo: Frank Schulenburg / Wikimedia Commons, CC BY-SA 4.0"
+ },
+ "hook": [
+  "THIS BEER WAS",
+  "FIRST BREWED IN",
+  "*OLD DAIRY TANKS"
+ ],
+ "story": {
+  "head": "From a homebrew shop to a brewery",
+  "body": "Ken Grossman opened a homebrew shop in Chico, California, in 1976. In 1980 he and Paul Camusi started a brewery in a warehouse, pieced together from discarded dairy equipment and scrap metal. They brewed their first batch of Pale Ale that November."
+ },
+ "profile": [
+  [
+   "BREWERY",
+   "Sierra Nevada Brewing Co."
+  ],
+  [
+   "ORIGIN",
+   "Chico, California, USA"
+  ],
+  [
+   "BREWED SINCE",
+   "1980"
+  ],
+  [
+   "STYLE",
+   "American pale ale"
+  ],
+  [
+   "ALCOHOL",
+   "5.6 % ABV"
+  ]
+ ],
+ "facts": [
+  {
+   "big": "CASCADE",
+   "head": "ONE HOP GIVES IT THE AROMA",
+   "body": "Cascade hops give the beer its pine and citrus aroma. The malts are two-row pale and caramelised malt."
+  },
+  {
+   "big": "1983",
+   "head": "FIRST PLACE AT A US BEER FESTIVAL",
+   "body": "In 1983 it took first place at the second Great American Beer Festival, then still a vote by visitors.",
+   "photo": {
+    "file": "Sierra Nevada - Pale Ale (15809951871).jpg",
+    "credit": "Photo: Davide D'Amico / Wikimedia Commons, CC BY-SA 2.0"
+   }
+  },
+  {
+   "big": "2",
+   "head": "TWO BREWERIES, ONE FAMILY",
+   "body": "Since 2014 a second brewery in Mills River, North Carolina, brews it for the East Coast. The company is still privately owned."
+  }
+ ],
+ "question": "Which beer started the craft beer boom where you live?",
+ "music": "own-06-piano.mp3",
+ "sources": [
+  "https://en.wikipedia.org/wiki/Sierra_Nevada_Brewing_Company",
+  "https://www.sierranevada.com/beer/pale-ale",
+  "https://sierranevada.com/about-us",
+  "https://en.wikipedia.org/wiki/Ken_Grossman"
+ ],
+ "notes": "Wikipedia intro says 'established 1979', body/infobox 1980; first batch November 1980. GABF 1983 was a consumer preference poll (official site).",
+ "style": {
+  "bg": "split",
+  "align": "left",
+  "header": "logo-right",
+  "order": "facts-first",
+  "motion": "panl",
+  "hook_y": 0.5,
+  "pace": 1.08,
+  "big_first": true,
+  "trans": [
+   "dissolve",
+   "smoothleft",
+   "fadeblack"
+  ],
+  "nfacts": 3,
+  "fact_order": "reverse",
+  "seed": 1049
+ }
+}

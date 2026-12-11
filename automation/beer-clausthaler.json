@@ -1,0 +1,105 @@
+{
+ "slug": "clausthaler",
+ "name": "Clausthaler Original",
+ "short": "Clausthaler",
+ "city": "Frankfurt",
+ "country": "Germany",
+ "flag_file": "Flag_of_Germany.svg",
+ "colours": [
+  [
+   0,
+   70,
+   140
+  ],
+  [
+   230,
+   190,
+   90
+  ]
+ ],
+ "accent": [
+  230,
+  190,
+  90
+ ],
+ "cover": {
+  "file": "Clausthaler (Beer- germany).jpg",
+  "credit": "Photo: Pernak / Wikimedia Commons, CC BY-SA 3.0"
+ },
+ "hook": [
+  "THIS ALCOHOL-FREE",
+  "BEER STARTED",
+  "*UNDER ANOTHER NAME"
+ ],
+ "story": {
+  "head": "An alcohol-free beer in disguise",
+  "body": "Clausthaler was developed in the 1970s and launched in 1979. At first it was offered to bar owners and shops as \"Prinzenbier\". Only later were they told it was alcohol-free."
+ },
+ "profile": [
+  [
+   "BREWERY",
+   "Radeberger Group"
+  ],
+  [
+   "ORIGIN",
+   "Frankfurt, Germany"
+  ],
+  [
+   "BREWED SINCE",
+   "1979"
+  ],
+  [
+   "STYLE",
+   "Alcohol-free lager"
+  ],
+  [
+   "ALCOHOL",
+   "under 0.5 % ABV"
+  ]
+ ],
+ "facts": [
+  {
+   "big": "STOP",
+   "head": "FERMENTATION IS STOPPED EARLY",
+   "body": "With its \"controlled fermentation\" the brewers stop fermentation before alcohol can build up."
+  },
+  {
+   "big": "55 %",
+   "head": "A HUGE SHARE OF THE MARKET",
+   "body": "By 1981 the brand had 55 % of the German market for alcohol-free beer, according to Clausthaler."
+  },
+  {
+   "big": "2023",
+   "head": "A NEW HOME IN DORTMUND",
+   "body": "It was first brewed at the Binding brewery in Frankfurt. That brewery closed in 2023. Today Clausthaler is brewed in Dortmund."
+  }
+ ],
+ "question": "Have you ever tried an alcohol-free beer?",
+ "music": "own-04-lofi.mp3",
+ "sources": [
+  "https://www.clausthaler.de/en/history",
+  "https://www.tastingtable.com/1148064/this-is-the-worlds-oldest-non-alcoholic-beer-brand",
+  "https://en.wikipedia.org/wiki/Binding_Brewery",
+  "https://de.wikipedia.org/wiki/Dortmunder_Actien-Brauerei",
+  "https://brauwelt.com/en/international-report/europe-russia/644940-costly-overcapacities-–-radeberger-group-closes-frankfurt-brewery"
+ ],
+ "notes": "55 % share is the brand's own claim (marked 'according to Clausthaler'). Frankfurt Binding brewery closed 2023.",
+ "style": {
+  "bg": "split",
+  "align": "left",
+  "header": "logo-left",
+  "order": "facts-first",
+  "motion": "out",
+  "hook_y": 0.5,
+  "pace": 1.0,
+  "big_first": false,
+  "trans": [
+   "circleopen",
+   "fade",
+   "slideup"
+  ],
+  "nfacts": 3,
+  "fact_order": "reverse",
+  "seed": 1070
+ }
+}

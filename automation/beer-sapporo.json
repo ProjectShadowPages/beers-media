@@ -1,0 +1,108 @@
+{
+ "slug": "sapporo",
+ "name": "Sapporo",
+ "short": "Sapporo",
+ "city": "Sapporo",
+ "country": "Japan",
+ "flag_file": "Flag_of_Japan.svg",
+ "colours": [
+  [
+   200,
+   30,
+   40
+  ],
+  [
+   240,
+   200,
+   80
+  ]
+ ],
+ "accent": [
+  240,
+  200,
+  80
+ ],
+ "cover": {
+  "file": "Vintage beer barrels at Sapporo Beer Museum, Sapporo, Hokkaido.jpg",
+  "credit": "Photo: Choi2451 / Wikimedia Commons, CC BY-SA 3.0"
+ },
+ "hook": [
+  "JAPAN'S OLDEST",
+  "BEER BRAND",
+  "*STARTED WITH A STAR"
+ ],
+ "story": {
+  "head": "A brewery for a new frontier",
+  "body": "In 1876 the Kaitakushi, the government office set up to develop Hokkaido, built a brewery in Sapporo. Its first brewmaster, Seibei Nakagawa, had learned brewing in Germany. The first Sapporo lager went on sale in 1877."
+ },
+ "profile": [
+  [
+   "BREWERY",
+   "Sapporo Breweries"
+  ],
+  [
+   "ORIGIN",
+   "Sapporo, Hokkaido, Japan"
+  ],
+  [
+   "BREWED SINCE",
+   "1876"
+  ],
+  [
+   "STYLE",
+   "Lager"
+  ],
+  [
+   "ALCOHOL",
+   "about 5 % ABV"
+  ]
+ ],
+ "facts": [
+  {
+   "big": "STAR",
+   "head": "THE STAR COMES FROM THE KAITAKUSHI",
+   "body": "The North Star was the symbol of the Kaitakushi. It is still the symbol of Sapporo beer today."
+  },
+  {
+   "big": "1890",
+   "head": "A MUSEUM IN AN OLD SUGAR FACTORY",
+   "body": "The red-brick Sapporo Beer Museum was built in 1890 as a sugar factory, later became a brewery and opened as a museum in 1987.",
+   "photo": {
+    "file": "Sapporo Beer Museum4.jpg",
+    "credit": "Photo: Ninosan / Wikimedia Commons, CC0"
+   }
+  },
+  {
+   "big": "1956",
+   "head": "THE NAME CAME BACK",
+   "body": "All beer brands were halted in 1943, during the war, and in 1949 the company was split up. The Sapporo name returned in 1956."
+  }
+ ],
+ "question": "Have you visited a brewery museum?",
+ "music": "own-02-bright.mp3",
+ "sources": [
+  "https://en.wikipedia.org/wiki/Sapporo_Breweries",
+  "https://www.sapporobeer.jp/english/company/history/roots.html",
+  "https://en.wikipedia.org/wiki/Sapporo_Beer_Museum",
+  "https://visit.sapporo.travel/discover/cuisine/sapporo-beer-garden/"
+ ],
+ "notes": "ABV varies by market (Black Label 5 %, Premium export 4.9 %), hence 'about 5 %'.",
+ "style": {
+  "bg": "panel",
+  "align": "center",
+  "header": "logo-right",
+  "order": "profile-first",
+  "motion": "in",
+  "hook_y": 0.46,
+  "pace": 0.96,
+  "big_first": true,
+  "trans": [
+   "fade",
+   "slideleft",
+   "dissolve"
+  ],
+  "nfacts": 3,
+  "fact_order": "middle-first",
+  "seed": 1056
+ }
+}

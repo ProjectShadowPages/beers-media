@@ -70,7 +70,13 @@ SUBJ = {"pilsner-urquell": "the main gate of the Pilsner Urquell brewery in Plze
         "bavaria-00": "a can and a glass of Bavaria 0.0% alcohol-free beer",
         "schlenkerla": "the half-timbered Schlenkerla tavern in Bamberg",
         "tsingtao": "an illuminated display inside the Tsingtao Brewery Museum in Qingdao",
-        "guinness": "the St James's Gate Brewery buildings in Dublin"}
+        "guinness": "the St James's Gate Brewery buildings in Dublin",
+        "sierra-nevada-pale-ale": "the Sierra Nevada brewery in Chico at dusk, with copper kettles behind tall windows",
+        "sapporo": "the red-brick Sapporo Beer Museum with a stack of old wooden barrels",
+        "quilmes": "a light blue and white can of Quilmes Clásica",
+        "clausthaler": "a bottle of Clausthaler alcohol-free beer",
+        "castle-lager": "an illuminated round Castle Lager sign",
+        "coopers-sparkling-ale": "kegs lined up in the Coopers brewhouse in Adelaide"}
 RESP = "Enjoy responsibly · Legal drinking age only."
 def alts(slug):
     d = json.load(open(f"beer-{slug}.json", encoding="utf-8"))
