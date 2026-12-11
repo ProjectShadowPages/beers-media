@@ -144,7 +144,7 @@ Johannesburg grew out of a gold rush, and so did Castle Lager: Charles Glass sol
 Photo: Ossewa / Wikimedia Commons, CC BY 4.0
 
 **Bluesky – video post (Short)**
-Was Castle Lager really Charles Glass's work? One historian says his wife Lisa did most of it. The story is disputed. 🇿🇦 Enjoy responsibly. #beer
+Was Castle Lager really Charles Glass's work? One historian says his wife Lisa was mainly responsible for creating it. The story is disputed. 🇿🇦 Enjoy responsibly. #beer
 Photos: Ossewa / Wikimedia Commons, CC BY 4.0 and CC BY-SA 4.0
 
 ## 6. Coopers Sparkling Ale (Australia)

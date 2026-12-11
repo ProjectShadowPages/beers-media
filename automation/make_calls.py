@@ -80,7 +80,7 @@ SUBJ = {"pilsner-urquell": "the main gate of the Pilsner Urquell brewery in Plze
 RESP = "Enjoy responsibly · Legal drinking age only."
 def alts(slug):
     d = json.load(open(f"beer-{slug}.json", encoding="utf-8"))
-    hook = " ".join(h.lstrip("*") for h in d["hook"]).capitalize()
+    hook = " ".join(h.lstrip("*") for h in d["hook"]).lower(); hook = hook[0].upper() + hook[1:]
     return [f"Cover slide for {d['name']}, {d['country']}: photo of {SUBJ[slug]}. Headline: {hook}. {RESP}",
             f"Story slide: {d['story']['head']}. {d['story']['body']}",
             f"Profile of {d['name']}: " + "; ".join(f"{k.capitalize()}: {v}" for k, v in d["profile"]) + ".",
