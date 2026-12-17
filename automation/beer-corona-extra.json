@@ -1,0 +1,111 @@
+{
+ "slug": "corona-extra",
+ "name": "Corona Extra",
+ "short": "Corona",
+ "city": "Mexico City",
+ "country": "Mexico",
+ "flag_file": "Flag_of_Mexico.svg",
+ "colours": [
+  [
+   20,
+   40,
+   110
+  ],
+  [
+   240,
+   200,
+   80
+  ]
+ ],
+ "accent": [
+  240,
+  200,
+  80
+ ],
+ "cover": {
+  "file": "Corona Extra bottle.jpg",
+  "credit": "Photo: Kimjon12 / Wikimedia Commons, CC BY-SA 4.0",
+  "alt": "a bottle of Corona Extra with a lime wedge in its neck on a bar counter",
+  "headline": "Its label is not paper: it is printed on glass"
+ },
+ "hook": [
+  "ITS LABEL IS",
+  "NOT PAPER",
+  "*PRINTED ON GLASS"
+ ],
+ "story": {
+  "head": "Born in Mexico City in 1925",
+  "body": "Cervecería Modelo was founded in Mexico City in 1922 and opened its first brewery in 1925. It launched Modelo beer first, and about a month later Corona Extra followed. Corona is Spanish for 'crown', and a crown still sits on the label."
+ },
+ "profile": [
+  [
+   "BREWERY",
+   "Grupo Modelo (AB InBev)"
+  ],
+  [
+   "ORIGIN",
+   "Mexico City, Mexico"
+  ],
+  [
+   "BREWED SINCE",
+   "1925"
+  ],
+  [
+   "STYLE",
+   "Pale lager"
+  ],
+  [
+   "ALCOHOL",
+   "about 4.5 % ABV"
+  ]
+ ],
+ "facts": [
+  {
+   "big": "1940",
+   "head": "THE LABEL IS ON THE GLASS",
+   "body": "The company says it began printing the label directly on the bottle in 1940. The clear glass shows the golden beer inside."
+  },
+  {
+   "big": "LIME?",
+   "head": "NOBODY KNOWS WHERE THE LIME CAME FROM",
+   "body": "No one knows for sure how the lime wedge in the neck began. According to Craft Beer & Brewing, few Mexicans serve Corona this way."
+  },
+  {
+   "big": "$20.1 BN",
+   "head": "NOW PART OF AB INBEV",
+   "body": "In 2012 AB InBev agreed to buy the rest of Grupo Modelo for US$20.1 billion. In the US, the rights to the brand went to Constellation Brands.",
+   "photo": {
+    "file": "Corona Extra Chac Mool.jpg",
+    "credit": "Photo: Daniel Lobo / Wikimedia Commons, CC BY 2.0"
+   }
+  }
+ ],
+ "question": "Which beer label from your country would you recognise anywhere?",
+ "music": "own-08-hardrock.mp3",
+ "sources": [
+  "https://corona.com/about-us",
+  "https://mexiconewsdaily.com/lifestyle/food/made-in-mexico-corona-beer-100th-anniversary-mexico/",
+  "https://beerandbrewing.com/dictionary/MIqZMAURFM",
+  "https://en.wikipedia.org/wiki/Grupo_Modelo",
+  "https://www.coronausa.com/pages/corona-extra"
+ ],
+ "notes": "Beer and brand still exist (Dec 2026): corona.com and coronausa.com (imported by Crown Imports/Constellation in the US); Grupo Modelo is owned by AB InBev. 1940 printed label is the company's own timeline ('first directly printed label on the bottle'), worded as 'the company says' and without the 'first' claim; Craft Beer & Brewing confirms the printed-on label and clear bottle. The often-repeated '10th anniversary of the brewery' (Craft Beer & Brewing, Wikipedia) does not fit Modelo's founding (incorporated 1922, first brewery 1925 per Mexico News Daily), so left out. The Puerto Vallarta church origin of the crown is disputed (Mexico News Daily: no contemporary record; church finished only 1930), so left out; only 'corona = crown' is stated. Lime origin: Mexico News Daily says nobody knows; worded as such. ABV varies by market (US site 4.6 %, label in cover photo and UK 4.5 %), hence 'about 4.5 %'. AB InBev deal agreed 2012 (US$20.1 bn), completed 2013 after US antitrust case; US rights to Constellation. Export count differs by source (150+ vs 180+ countries), so not used. Cover is CC BY-SA 4.0 (Kimjon12); fact photo is CC BY 2.0 (Daniel Lobo, Tulum).",
+ "style": {
+  "bg": "panel",
+  "align": "left",
+  "header": "logo-left",
+  "order": "facts-first",
+  "motion": "out",
+  "hook_y": 0.46,
+  "pace": 1.04,
+  "big_first": true,
+  "trans": [
+   "circleopen",
+   "fade",
+   "slideup"
+  ],
+  "nfacts": 3,
+  "fact_order": "middle-first",
+  "seed": 1098
+ }
+}

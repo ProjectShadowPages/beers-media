@@ -1,0 +1,112 @@
+{
+ "slug": "athletic-run-wild",
+ "name": "Athletic Run Wild IPA",
+ "short": "Run Wild",
+ "city": "Stratford",
+ "country": "USA",
+ "flag_file": "Flag_of_the_United_States.svg",
+ "colours": [
+  [
+   40,
+   60,
+   90
+  ],
+  [
+   120,
+   190,
+   220
+  ]
+ ],
+ "accent": [
+  215,
+  225,
+  80
+ ],
+ "cover": {
+  "file": "AthleticBrewingBeersForSale.jpg",
+  "credit": "Photo: MentholFlavoredOreo / Wikimedia Commons, CC0",
+  "alt": "six-pack boxes of Athletic Brewing non-alcoholic beer on a shop shelf, including Run Wild IPA with its light blue can design",
+  "headline": "200 brewers turned it down, one said yes"
+ },
+ "hook": [
+  "200 BREWERS",
+  "TURNED IT DOWN",
+  "*ONE SAID YES"
+ ],
+ "story": {
+  "head": "A brewery with no alcohol",
+  "body": "Bill Shufelt, a finance trader, stopped drinking alcohol in the early 2010s. In 2017 he and brewer John Walker founded Athletic Brewing to make better-tasting non-alcoholic beer. Their brewery in Stratford, Connecticut, opened in 2018 with Run Wild IPA."
+ },
+ "profile": [
+  [
+   "BREWERY",
+   "Athletic Brewing Company"
+  ],
+  [
+   "ORIGIN",
+   "Stratford, Connecticut, USA"
+  ],
+  [
+   "BREWED SINCE",
+   "2018"
+  ],
+  [
+   "STYLE",
+   "Non-alcoholic IPA"
+  ],
+  [
+   "ALCOHOL",
+   "under 0.5 % ABV"
+  ]
+ ],
+ "facts": [
+  {
+   "big": "0.5 %",
+   "head": "NO ALCOHOL TAKEN OUT",
+   "body": "The founders say they brew the beer so that it stays under 0.5 % ABV, instead of removing alcohol from a regular beer. The method is kept secret."
+  },
+  {
+   "big": "5",
+   "head": "FIVE NORTHWEST HOPS",
+   "body": "Run Wild is brewed with five hops from the US Northwest and with barley, oats and wheat. It has 35 IBUs of bitterness.",
+   "photo": {
+    "file": "Hop Field Near Moxee, WA. east of Yakima. (10933499164).jpg",
+    "credit": "Photo: Robert Ashworth / Wikimedia Commons, CC BY 2.0"
+   }
+  },
+  {
+   "big": "No. 6",
+   "head": "A TOP 10 US CRAFT BREWER",
+   "body": "In 2025 the Brewers Association ranked Athletic sixth among US craft brewers by volume. Its beers are brewed in Milford, Connecticut, and San Diego."
+  }
+ ],
+ "question": "Which alcohol-free beer is best known where you live?",
+ "music": "own-04-lofi.mp3",
+ "sources": [
+  "https://en.wikipedia.org/wiki/Athletic_Brewing_Company",
+  "https://www.goodbeerhunting.com/blog/2020/9/14/out-of-the-penalty-box-athletic-brewing-company-in-stratford-connecticut",
+  "https://athleticbrewing.com/products/run-wild",
+  "https://www.wshu.org/connecticut-news/2022-06-20/the-largest-non-alcoholic-brewery-in-the-u-s-opens-in-milford",
+  "https://preview-prod.w.sfchronicle.com/business/article/Brewery-in-Stratford-to-focus-on-nonalcoholic-beer-12416706.php",
+  "https://www.americancraftbeer.com/top-50-american-craft-breweries-2025/"
+ ],
+ "notes": "Still exists (Dec 2026): Run Wild IPA is sold on athleticbrewing.com (bestseller, new packaging May 2026); the company was named 2026 Brewery of the Year at the International Non-Alcoholic Competition (July 2026). '200 brewers turned it down, one said yes': Good Beer Hunting reports Shufelt spoke with over 200 brewers and all but one turned him down (founder account). 'No alcohol removed' is the founders' description of their proprietary process, worded as such. 'First/largest US brewery dedicated only to non-alcoholic beer' is a company/press description (WSHU, Wikipedia), so not used as a hard claim. Stratford brewery opened May 2018 (Wikipedia); retail distribution began June 2018 (GBH). The company footer today lists only Milford, CT and San Diego, CA, so the fact says it is brewed there; whether Stratford still brews is unclear. ABV: official site gives only 'under 0.5 % alc/vol' (US non-alcoholic limit). 65 kcal per 12 oz is on the official site but deliberately not used (no health/diet angle). Brewers Association rank No. 8 is for 2024 volume (per Wikipedia). Fact photo is a hop yard near Moxee, Washington (Pacific Northwest), illustrating the hops, not Athletic's own suppliers. Commons author field for the hop photo reads 'Robert Ashworth from Bellingham, WA., USA' (Flickr import), shortened to the name. CROP WARNING: the cover is a wide panorama (4088x1764); the Run Wild box is right of centre (about 62 % across), so a centred 9:16 Short crop cuts the Run Wild can in half – check the contact sheet.",
+ "style": {
+  "bg": "panel",
+  "align": "center",
+  "header": "logo-left",
+  "order": "profile-first",
+  "motion": "panr",
+  "hook_y": 0.46,
+  "pace": 1.08,
+  "big_first": false,
+  "trans": [
+   "smoothup",
+   "fadeblack",
+   "wipeleft"
+  ],
+  "nfacts": 3,
+  "fact_order": "middle-first",
+  "seed": 1119
+ }
+}

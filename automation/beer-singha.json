@@ -1,0 +1,111 @@
+{
+ "slug": "singha",
+ "name": "Singha",
+ "short": "Singha",
+ "city": "Bangkok",
+ "country": "Thailand",
+ "flag_file": "Flag_of_Thailand.svg",
+ "colours": [
+  [
+   200,
+   150,
+   40
+  ],
+  [
+   240,
+   235,
+   220
+  ]
+ ],
+ "accent": [
+  240,
+  200,
+  80
+ ],
+ "cover": {
+  "file": "Singha (Boon Rawd Brewery).jpg",
+  "credit": "Photo: Pansebert / Wikimedia Commons, CC0",
+  "alt": "a white and gold can of Singha beer with a golden lion and a small royal Garuda emblem, standing on a white table"
+ },
+ "hook": [
+  "THAILAND'S",
+  "FIRST BREWERY",
+  "*DATES FROM 1933"
+ ],
+ "story": {
+  "head": "A nobleman learns to brew",
+  "body": "In 1930 Boonrawd Sreshthaputra, a nobleman known as Phraya Bhirom Bhakdi, applied to the government to brew beer and travelled to Europe to learn how. In 1933 he built Boon Rawd Brewery in Bangkok, the first in Thailand. His descendants, the Bhirombhakdi family, still run it."
+ },
+ "profile": [
+  [
+   "BREWERY",
+   "Boon Rawd Brewery"
+  ],
+  [
+   "ORIGIN",
+   "Bangkok, Thailand"
+  ],
+  [
+   "BREWED SINCE",
+   "1933"
+  ],
+  [
+   "STYLE",
+   "Lager"
+  ],
+  [
+   "ALCOHOL",
+   "about 5 % ABV"
+  ]
+ ],
+ "facts": [
+  {
+   "big": "60 %",
+   "head": "MOST OF THE THAI MARKET",
+   "body": "Beer was first brewed in Thailand at Boon Rawd. By the late 1930s it already sold more than 60 % of the beer in the country."
+  },
+  {
+   "big": "1939",
+   "head": "A ROYAL BIRD ON EVERY BOTTLE",
+   "body": "On 25 October 1939 the brewery received a royal warrant. The Garuda emblem and the words \"By Royal Permission\" sit on every Singha neck label.",
+   "photo": {
+    "file": "Singha beer 2.jpg",
+    "credit": "Photo: kallerna / Wikimedia Commons, CC BY-SA 3.0"
+   }
+  },
+  {
+   "big": "LION",
+   "head": "A LION FROM OLD TALES",
+   "body": "The Singha is a mythical lion from Hindu and Thai tales. The same old word for lion is hidden in the name Singapore."
+  }
+ ],
+ "question": "Which animal or symbol is on a beer label from your country?",
+ "music": "own-06-piano.mp3",
+ "sources": [
+  "https://en.wikipedia.org/wiki/Boon_Rawd_Brewery",
+  "https://en.wikipedia.org/wiki/Beer_in_Thailand",
+  "https://www.nationthailand.com/business/corporate/40064195",
+  "https://competence.khs.com/en/012015-market-of-contrasts/with-a-roayal-seal/",
+  "https://www.beerandbrewing.com/dictionary/WJFYHVZYxV",
+  "https://www.shepherdneame.co.uk/beer/singha"
+ ],
+ "notes": "Launch date of Singha disputed: the company account (The Singha Story via The Nation 2026; 'since 1933' on the can; Shepherd Neame) says the brewery opened on 6 July 1933 and Singha went on sale the next day; KHS and Wikipedia say the first bottles came off the line in 1934. Hence only the brewery's 1933 founding is stated and BREWED SINCE uses the company's 1933. Market share: The Nation says over 60 % by 1938, KHS 'just under two thirds' by 1941 – worded 'more than 60 % by the late 1930s'. Royal warrant 25 Oct 1939 (Wikipedia, Craft Beer & Brewing, soravij.com); king not named because Wikipedia's 'King Rama VII's Regent' conflicts with 1939 being Rama VIII's reign. Europe trip: Wikipedia says Germany and Denmark, KHS 'Europe' – worded 'Europe'. ABV varies by market (UK bottle 4.8 %, can 5.0 %; LCBO 5 %), hence 'about 5 %'. Boon Rawd Brewery and Singha still exist under these names (Nation article March 2026, Shepherd Neame page, Singha Corporation).",
+ "style": {
+  "bg": "blur",
+  "align": "left",
+  "header": "logo-right",
+  "order": "facts-first",
+  "motion": "panl",
+  "hook_y": 0.4,
+  "pace": 1.0,
+  "big_first": false,
+  "trans": [
+   "dissolve",
+   "smoothleft",
+   "fadeblack"
+  ],
+  "nfacts": 3,
+  "fact_order": "as-is",
+  "seed": 1105
+ }
+}

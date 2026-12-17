@@ -85,7 +85,7 @@ def _item(slug): return json.load(open(f"{PREFIX}{slug}.json", encoding="utf-8")
 def _country(d):
     c = d["country"]; return c.title() if c.isupper() and len(c) > 3 else c
 def _hook(d):
-    h = " ".join(x.lstrip("*") for x in d["hook"]).lower(); return h[0].upper() + h[1:]
+    h = (d.get("cover") or {}).get("headline") or " ".join(x.lstrip("*") for x in d["hook"]).lower(); return h[0].upper() + h[1:]
 def _photo(d):
     a = (d.get("cover") or {}).get("alt") or FALLBACK.get(d["slug"])
     if not a: raise SystemExit(f'cover.alt missing in {PREFIX}{d["slug"]}.json: add one sentence describing the photo')
@@ -98,7 +98,7 @@ def alts(slug):
             f"End slide: {d['question']}{EXTRA}"]
 def video_alt(slug):
     d = _item(slug)
-    return [f"Short video about {d['name']}, {_country(d)}: {_hook(d)}. Text slides with the story and facts over a photo of {_photo(d)}.{EXTRA}"]
+    return [f"Short video about {d['name']}, {_country(d)}: {_hook(d)}. It opens on a photo of {_photo(d)}, followed by text slides with the story and facts.{EXTRA}"]
 for c in calls:
     k = c["kind"]
     if k == "bi": c["info"]["mediaAltText"] = alts(c["slug"])

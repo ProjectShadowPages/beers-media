@@ -1,0 +1,106 @@
+{
+ "slug": "st-george-ethiopia",
+ "name": "St. George Beer",
+ "short": "St. George",
+ "city": "Addis Ababa",
+ "country": "Ethiopia",
+ "flag_file": "Flag_of_Ethiopia.svg",
+ "colours": [
+  [
+   200,
+   30,
+   40
+  ],
+  [
+   240,
+   200,
+   60
+  ]
+ ],
+ "accent": [
+  250,
+  215,
+  40
+ ],
+ "cover": {
+  "file": "Hoisting a Mug of St. George's Draft Beer - Adigrat - Ethiopia (8706601227).jpg",
+  "credit": "Photo: Adam Jones / Wikimedia Commons, CC BY-SA 2.0",
+  "alt": "a hand holding up a glass mug of St. George draught beer on a street in Adigrat, Ethiopia"
+ },
+ "hook": [
+  "ETHIOPIA'S FIRST",
+  "BREWERY OPENED",
+  "*IN 1922"
+ ],
+ "story": {
+  "head": "Ethiopia's first brewery",
+  "body": "In 1922, in the reign of Empress Zewditu, the St. George Brewery opened in Addis Ababa with imperial consent. Hand-powered machines moved the raw materials, and in its first year it filled about 200 to 300 half-litre bottles a day."
+ },
+ "profile": [
+  [
+   "BREWERY",
+   "BGI Ethiopia (St. George)"
+  ],
+  [
+   "ORIGIN",
+   "Addis Ababa, Ethiopia"
+  ],
+  [
+   "BREWED SINCE",
+   "1922"
+  ],
+  [
+   "STYLE",
+   "Lager"
+  ],
+  [
+   "ALCOHOL",
+   "about 4.5 % ABV"
+  ]
+ ],
+ "facts": [
+  {
+   "big": "SAINT",
+   "head": "NAMED AFTER A PATRON SAINT",
+   "body": "The beer is named after Saint George, Ethiopia's patron saint. In Ethiopian tradition he is linked with the victory over Italian forces in 1896."
+  },
+  {
+   "big": "1952",
+   "head": "SOLD TO THE STATE",
+   "body": "The founder sold the brewery to the government in 1952. After the 1974 revolution the Derg renamed it Pilsner, then Addis Brewery."
+  },
+  {
+   "big": "1998",
+   "head": "THE FIRST BREWERY PRIVATISED",
+   "body": "St. George was the first Ethiopian brewery to be privatised. In 1998 it was sold to BGI Ethiopia, part of the French Castel Group."
+  }
+ ],
+ "question": "Which beer where you live is named after a saint?",
+ "music": "own-05-upbeat.mp3",
+ "sources": [
+  "https://www.breweryhistory.com/journal/archive/185/Ethiopia.pdf",
+  "https://en.wikipedia.org/wiki/BGI_Ethiopia_PLC",
+  "https://en.wikipedia.org/wiki/Beer_in_Ethiopia",
+  "https://addisfortune.news/?p=27667",
+  "https://www.thereporterethiopia.com/35384/"
+ ],
+ "notes": "Founder: Brewery History (Getachew Senishaw & Ute Röschenthaler, no. 185, 2020) names him Mussie Dawit Hale, 'either Belgian or a German national with Ethiopian descent' – nationality uncertain, so no founder named on the slides; the suggested name 'Dawit Hosfeld' was not confirmed by any reliable source. 'First brewery in Ethiopia' (1922) is stated by Brewery History and Wikipedia. Saint George's link with the 1896 victory (Adwa) is worded as tradition. Privatisation: agreement signed September 1998, Castel's BIH took 73 % in February 1999 (Wikipedia; Addis Fortune says bought in 1999 for USD 10 million); Brewery History once also says 1991 for the sale, which is inconsistent – slides say 1998. Still exists: BGI Ethiopia (Castel Group) still makes St. George (Reporter Ethiopia and Capital Ethiopia 2023, Addis Fortune 2023); no 2026-dated source found, no sign of a name change. ABV: official BGI site not reachable; 4.5 % per BeerMenus, so 'about 4.5 %'. BeerMenus lists the brewer as Kombolcha Brewery (BGI Ethiopia). Cover credit: Commons author field reads 'Adam Jones from Kelowna, BC, Canada' (Flickr import); shortened to 'Adam Jones'. Background people are seen from behind/at a distance, not identifiable. A CC BY 4.0 bottle render 'St, George Beer.webp' (uploader MABGIE) exists but looks like an official marketing image, so it was not used (licence doubtful).",
+ "style": {
+  "bg": "split",
+  "align": "center",
+  "header": "logo-left",
+  "order": "profile-first",
+  "motion": "panr",
+  "hook_y": 0.5,
+  "pace": 0.96,
+  "big_first": true,
+  "trans": [
+   "smoothup",
+   "fadeblack",
+   "wipeleft"
+  ],
+  "nfacts": 3,
+  "fact_order": "reverse",
+  "seed": 1091
+ }
+}

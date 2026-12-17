@@ -1,0 +1,112 @@
+{
+ "slug": "carlsberg",
+ "name": "Carlsberg Pilsner",
+ "short": "Carlsberg",
+ "city": "Copenhagen",
+ "country": "Denmark",
+ "flag_file": "Flag_of_Denmark.svg",
+ "colours": [
+  [
+   0,
+   110,
+   60
+  ],
+  [
+   200,
+   16,
+   46
+  ]
+ ],
+ "accent": [
+  140,
+  210,
+  120
+ ],
+ "cover": {
+  "file": "Elephant Gate (Carlsberg) from Valby side.jpg",
+  "credit": "Photo: James Cridland / Wikimedia Commons, CC BY 2.0",
+  "alt": "the red-brick Elephant Gate at Carlsberg in Copenhagen, a tower with a green onion dome resting on stone elephants"
+ },
+ "hook": [
+  "THIS BREWERY",
+  "GAVE ITS YEAST",
+  "*AWAY FOR FREE"
+ ],
+ "story": {
+  "head": "A brewery on a hill",
+  "body": "J.C. Jacobsen opened his brewery just outside Copenhagen in 1847. In 1883 Emil Chr. Hansen at the Carlsberg Laboratory isolated a pure yeast culture. According to Carlsberg, Jacobsen then gave the pure yeast to other brewers for free."
+ },
+ "profile": [
+  [
+   "BREWERY",
+   "Carlsberg"
+  ],
+  [
+   "ORIGIN",
+   "Copenhagen, Denmark"
+  ],
+  [
+   "BREWED SINCE",
+   "1847"
+  ],
+  [
+   "STYLE",
+   "Pilsner (pale lager)"
+  ],
+  [
+   "ALCOHOL",
+   "5 % ABV (varies by market)"
+  ]
+ ],
+ "facts": [
+  {
+   "big": "CARL",
+   "head": "NAMED AFTER A FIVE-YEAR-OLD",
+   "body": "Jacobsen named the brewery after his five-year-old son Carl and 'bjerg', the Danish word for hill."
+  },
+  {
+   "big": "1875",
+   "head": "A LABORATORY FOR BREWING",
+   "body": "Jacobsen founded the Carlsberg Laboratory to study malting, brewing and fermentation.",
+   "photo": {
+    "file": "Carlsberg Laboratory, 1914.jpg",
+    "credit": "Photo: Peter Elfelt / Wikimedia Commons, CC BY 4.0"
+   }
+  },
+  {
+   "big": "1909",
+   "head": "ACIDITY GOT A NUMBER",
+   "body": "Chemist S.P.L. Sørensen, head of the laboratory's chemistry department, introduced the pH scale in 1909."
+  }
+ ],
+ "question": "Which invention from a brewery surprised you the most?",
+ "music": "own-01-warm.mp3",
+ "sources": [
+  "https://www.carlsberggroup.com/175-years",
+  "https://carlsberguk.co.uk/about-us/the-carlsberg-group/our-rich-heritage",
+  "https://carlsberg.com/en-sg/betterments/purified-yeast",
+  "https://www.carlsberg.com/en/our-beer",
+  "https://lex.dk/Carlsberg",
+  "https://en.wikipedia.org/wiki/Emil_Christian_Hansen",
+  "https://sciencehistory.org/education/scientific-biographies/soren-sorensen/"
+ ],
+ "notes": "Brand and brewer still exist in Dec 2026 (Carlsberg Group, CEO Jacob Aarup-Andersen per lex.dk; carlsberg.com sells 'Carlsberg Danish Pilsner'). 'Gave the yeast away for free' is Carlsberg's own account, worded 'According to Carlsberg'. BREWED SINCE 1847 refers to the brewery; the exact launch year of the Pilsner brand was not confirmed by two sources, so it is not stated (1904 is only confirmed as the year Bindesbøll designed the label). Production moved from Valby (Copenhagen) to Fredericia in 2008 (lex.dk); origin given as Copenhagen. ABV 5 % on carlsberg.com; UK Carlsberg Pilsner is 3.4 %, hence 'varies by market'. Laboratory photo is from 1914 (Peter Elfelt).",
+ "style": {
+  "bg": "split",
+  "align": "center",
+  "header": "logo-right",
+  "order": "profile-first",
+  "motion": "in",
+  "hook_y": 0.5,
+  "pace": 0.92,
+  "big_first": false,
+  "trans": [
+   "fade",
+   "slideleft",
+   "dissolve"
+  ],
+  "nfacts": 3,
+  "fact_order": "reverse",
+  "seed": 1112
+ }
+}

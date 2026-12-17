@@ -1,0 +1,113 @@
+{
+ "slug": "cusquena",
+ "name": "Cusqueña",
+ "short": "Cusqueña",
+ "city": "Cusco",
+ "country": "Peru",
+ "flag_file": "Flag_of_Peru.svg",
+ "colours": [
+  [
+   200,
+   20,
+   40
+  ],
+  [
+   235,
+   195,
+   95
+  ]
+ ],
+ "accent": [
+  235,
+  195,
+  95
+ ],
+ "cover": {
+  "file": "Cusqueña en cuzco.jpg",
+  "credit": "Photo: ta@keshi kimi / Wikimedia Commons, CC BY 2.0",
+  "alt": "a bottle of Cusqueña next to a glass of beer on a red table",
+  "headline": "This bottle wears an Inca wall"
+ },
+ "hook": [
+  "THIS BOTTLE",
+  "WEARS AN",
+  "*INCA WALL"
+ ],
+ "story": {
+  "head": "A German brewer in Cusco",
+  "body": "In 1908 the German Ernesto Günther and a group of entrepreneurs opened a brewery in Cusco, the old capital of the Inca Empire, high in the Andes. It was a branch of the Cervecería Alemana Günther & Tidow, which had already been brewing in Arequipa for about ten years."
+ },
+ "profile": [
+  [
+   "BREWERY",
+   "Backus (AB InBev)"
+  ],
+  [
+   "ORIGIN",
+   "Cusco, Peru"
+  ],
+  [
+   "BREWED SINCE",
+   "1908"
+  ],
+  [
+   "STYLE",
+   "Golden lager"
+  ],
+  [
+   "ALCOHOL",
+   "about 5 % ABV"
+  ]
+ ],
+ "facts": [
+  {
+   "big": "12",
+   "head": "AN INCA STONE ON THE BOTTLE",
+   "body": "The glass of the bottle is moulded like Inca stonework. Its design refers to Cusco's famous twelve-angled stone, set in the wall of an Inca palace.",
+   "photo": {
+    "file": "Twelve angle stone, 2021.jpg",
+    "credit": "Photo: WMrapids / Wikimedia Commons, CC0"
+   }
+  },
+  {
+   "big": "1955",
+   "head": "THE NAME CAME LATER",
+   "body": "The first beer from the Cusco brewery was sold as Pilsener Bier Cuzco. According to the newspaper Gestión, the Cusqueña name followed in 1955."
+  },
+  {
+   "big": "2000",
+   "head": "NOW PART OF BACKUS",
+   "body": "In 2000 Backus took over the southern Peruvian brewer Cervesur, owner of Cusqueña. Today Backus belongs to AB InBev."
+  }
+ ],
+ "question": "Which landmark from your city would you put on a beer bottle?",
+ "music": "own-05-upbeat.mp3",
+ "sources": [
+  "https://gestion.pe/economia/empresas/chile-estados-unidos-y-reino-unido-los-paises-que-tienen-en-comun-a-cerveza-cusquena-backus-ab-inbev-bebidas-alcoholicas-cervesur-exportacion-noticia/",
+  "https://en.wikipedia.org/wiki/Backus_and_Johnston_Brewery",
+  "https://www.peru-retail.com/estas-son-las-marcas-peruanas-de-consumo-con-mas-de-100-anos/",
+  "https://libero.pe/ocio/curiosidades/2023/08/30/quien-fundo-cerveza-cusquena-fue-peruano-ocurrio-hace-100-anos-957330",
+  "https://competition.adesignaward.com/design.php?ID=48281",
+  "https://en.wikipedia.org/wiki/Twelve-angled_stone",
+  "https://www.mercadonegro.pe/actualidad/cusquena-presenta-la-primera-cerveza-de-trigo-sin-alcohol-en-el-peru/"
+ ],
+ "notes": "Brand still exists under the name Cusqueña, owned by Backus (Unión de Cervecerías Peruanas Backus y Johnston, part of AB InBev); new Cusqueña Trigo Cero Alcohol launched Aug 2025 (Mercado Negro), Cusco plant listed on Wikipedia. 1908/Ernesto Günther/branch of Günther & Tidow (Arequipa) from Gestión, Peru Retail, Líbero. 1 October 1908 only in Líbero, so left out. 'Brewed since 1908' = the Cusco brewery; the Cusqueña name dates from 1955 per Gestión (worded 'according to'); A' Design Award brand profile instead says the company was renamed Cervesur in 1939 – company history before 1955 not fully consistent, so not used. Bottle: A' Design Award (Tridimage 2015 redesign) says the twelve-angled stone is referenced in the badge and depicted on the bottle structure; Líbero says the stone engraving came to the bottle in 1999 (single source, not used). ABV: Dorada/Golden Lager 4.8 % on most retail listings (Chile, UK, US), 5 % on some US listings; official site not reachable, hence 'about 5 %'. Stone photo is from 2021 (the stone was damaged by a vandal in Feb 2025). Cover photo: blurred people in background, not identifiable.",
+ "style": {
+  "bg": "split",
+  "align": "left",
+  "header": "logo-right",
+  "order": "facts-first",
+  "motion": "panl",
+  "hook_y": 0.5,
+  "pace": 1.04,
+  "big_first": true,
+  "trans": [
+   "dissolve",
+   "smoothleft",
+   "fadeblack"
+  ],
+  "nfacts": 3,
+  "fact_order": "reverse",
+  "seed": 1133
+ }
+}

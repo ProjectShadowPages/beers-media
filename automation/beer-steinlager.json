@@ -1,0 +1,110 @@
+{
+ "slug": "steinlager",
+ "name": "Steinlager Classic",
+ "short": "Steinlager",
+ "city": "Auckland",
+ "country": "New Zealand",
+ "flag_file": "Flag_of_New_Zealand.svg",
+ "colours": [
+  [
+   20,
+   110,
+   55
+  ],
+  [
+   200,
+   30,
+   40
+  ]
+ ],
+ "accent": [
+  240,
+  200,
+  90
+ ],
+ "cover": {
+  "file": "VOR 2011-2012 Steinlager.jpg",
+  "credit": "Photo: Grey World / Wikimedia Commons, CC BY 2.0",
+  "alt": "a moored racing yacht with red sail covers printed with the Steinlager name",
+  "headline": "A lager born from the Black Budget"
+ },
+ "hook": [
+  "A LAGER BORN",
+  "FROM THE",
+  "*BLACK BUDGET"
+ ],
+ "story": {
+  "head": "An answer to a tax shock",
+  "body": "On 26 June 1958 finance minister Arnold Nordmeyer's 'Black Budget' raised the tax on beer. According to Lion, the brewers saw it as a challenge to make a local lager that could rival the best imports. It was first sold as Steinecker and renamed Steinlager in 1962."
+ },
+ "profile": [
+  [
+   "BREWERY",
+   "Lion NZ"
+  ],
+  [
+   "ORIGIN",
+   "Auckland, New Zealand"
+  ],
+  [
+   "BREWED SINCE",
+   "1958"
+  ],
+  [
+   "STYLE",
+   "Lager"
+  ],
+  [
+   "ALCOHOL",
+   "5 % ABV"
+  ]
+ ],
+ "facts": [
+  {
+   "big": "4",
+   "head": "FOUR AWARDS IN A ROW",
+   "body": "Steinlager won the Les Amis du Vin award in Washington DC four years running, 1977 to 1980 according to the brand's history (another brand page says 1976 to 1979). The brand says it was then asked not to enter again."
+  },
+  {
+   "big": "6/6",
+   "head": "A YACHT THAT WON EVERY LEG",
+   "body": "The yacht Steinlager 2, skippered by Peter Blake, won all six legs of the 1989–90 Whitbread Round the World Race."
+  },
+  {
+   "big": "NELSON",
+   "head": "HOPS FROM THE SOUTH ISLAND",
+   "body": "Steinlager Classic gets its bitterness from Green Bullet hops grown in Nelson, the brewery says. It is brewed in Auckland."
+  }
+ ],
+ "question": "Do you know a beer that was born because of a tax or a law?",
+ "music": "own-07-rock.mp3",
+ "sources": [
+  "https://www.steinlager.com/our-history/",
+  "https://steinlager.com/steinlager-classic",
+  "https://lionco.com/who-we-are/our-history",
+  "https://en.wikipedia.org/wiki/Black_Budget_(New_Zealand)",
+  "https://www.nzherald.co.nz/sponsored-stories/black-is-the-new-green/CBWL3NVV6DGN75DGV7B5GNAFAA/",
+  "https://www.theoceanrace.com/en/news/12365_Sir-Peter-Blake",
+  "https://www.yachtingworld.com/extraordinary-boats/steinlager-2-peter-blake-boat-refit-whitbread-122544",
+  "https://steinlager.com/faqs"
+ ],
+ "notes": "Still exists (Dec 2026): Steinlager Classic, 5 % ABV, sold by Lion NZ (steinlager.com, NZ supermarket listings); brewed at Lion's 'The Pride' brewery in Auckland (steinlager.com FAQ). Original name: Lion and steinlager.com both say Steinecker (1958), renamed Steinlager in 1962; no reliable source found for 'New Zealand Lager' as the first name (the old label read 'New Zealand Steinlager Lager Beer'), so not used. A Christchurch Press headline 'Name Of Beer Changed' (23 Oct 1963) and a 'Lager trade mark' item (Aug 1962) exist on Papers Past but could not be read (bot protection), so the exact date and reason of the rename are unverified; reason not stated. Black Budget: 26 June 1958, Nordmeyer, raised beer tax (Wikipedia); that the brewers made Steinlager as an answer to it is the company's account, worded 'According to Lion'. Les Amis du Vin years are disputed between the brand's own pages (one says 1976–1979, the other 1977–1980); the 1981 poster (cover) says 1977 1978 1979 1980, used with 'a 1981 poster lists'. 'Asked not to enter again' is brand legend, worded 'the brand says'. In 1958 the brewer was New Zealand Breweries (Lion Brewery was part of it; took the Lion name 1977/1997), so profile says Lion NZ today. Wikipedia article on Steinlager could not be fetched here. Cover replaced 17.12.2026: the Lion poster's CC BY 4.0 had no permission/VRT record.",
+ "style": {
+  "bg": "blur",
+  "align": "left",
+  "header": "logo-left",
+  "order": "facts-first",
+  "motion": "out",
+  "hook_y": 0.4,
+  "pace": 0.96,
+  "big_first": true,
+  "trans": [
+   "circleopen",
+   "fade",
+   "slideup"
+  ],
+  "nfacts": 3,
+  "fact_order": "as-is",
+  "seed": 1126
+ }
+}
