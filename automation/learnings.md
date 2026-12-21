@@ -8,3 +8,6 @@ Findings from Metricool analytics (step 1b of RUN-week.md). Hints only while the
 - Pinterest: almost no impressions yet (max 1 per pin) – too early to judge; keep titles keyword-first ("<Beer>, <Country>: …").
 - Bluesky: image carousels get the few likes/reposts (1–2 each), video posts mostly none. Openers with a year or number in the first sentence (Pilsner 1838, Sierra Nevada 1980, Sapporo 1876) collected the reposts.
 - Use this week: prefer hooks with a surprising "first"/number/sensory claim; put the year in the first Bluesky sentence; keep posting times unchanged (far less than 4 weeks of data).
+
+## Correction 2026-12-21
+- The section of 2026-12-17 says Bluesky posts with a year up front "collected the reposts". The figures are REPLIES (BKPO09), not reposts (BKPO10). Beers has 0 reposts so far.
