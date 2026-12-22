@@ -117,11 +117,13 @@ def header(club, im, W, short, side):
     d = ImageDraw.Draw(im)
     d.rectangle([0, 0, W, 14], fill=club.acc)
     m = 90 if short else 40
-    fl = club.flag_img(60)
+    fl = club.flag_img(60) if club.flag is not None else None
     if side == "logo-left":
-        club.paste_logo(im, m, m + 10, 110); im.paste(fl, (W - m - fl.width, m + 35))
+        club.paste_logo(im, m, m + 10, 110)
+        if fl: im.paste(fl, (W - m - fl.width, m + 35))
     else:
-        club.paste_logo(im, W - m - 110, m + 10, 110); im.paste(fl, (m, m + 35))
+        club.paste_logo(im, W - m - 110, m + 10, 110)
+        if fl: im.paste(fl, (m, m + 35))
 
 
 # ---------- slides ----------
@@ -208,10 +210,21 @@ def short(club, music_dir):
     fo = s.get("fact_order", "as-is")
     if fo == "reverse": facts = facts[::-1]
     elif fo == "middle-first" and len(facts) > 2: facts = [facts[1], facts[0]] + facts[2:]
-    fact_frames = [(club.slide_fact(W, H, i, True), 6.2 * p) for i in facts]
+    is_list = club.c.get("format") == "list"  # comparison/ranking Short (test from Jan 2027)
+    if is_list: facts = list(range(len(club.c["facts"])))  # all entries, in the written order
+    fact_frames = []
+    for i in facts:
+        ff = club.c["facts"][i].get("flag_file")  # own flag per entry
+        if ff:
+            from build import commons
+            keep, club.flag = club.flag, Image.open(commons(ff, 330)).convert("RGBA")
+        fact_frames.append((club.slide_fact(W, H, i, True), 4.6 if is_list else 6.2 * p))
+        if ff: club.flag = keep
     prof = [(club.slide_profile(W, H, True), 6.8 * p)]
     body = prof + fact_frames if s["order"] == "profile-first" else fact_frames + prof
     frames = [(club.slide_cover(W, H, True), 3.6 * p), (club.slide_story(W, H, True), 7.6 * p)] + body + [(club.slide_end(W, H, True), 3.2)]
+    if is_list:  # cover -> entries -> overview list -> end; no story slide
+        frames = [(club.slide_cover(W, H, True), 2.6)] + fact_frames + [(prof[0][0], 5.0), (club.slide_end(W, H, True), 3.0)]
     out_dir = club.out
     for f in os.listdir(out_dir):
         if f.startswith(club.c["slug"] + "-short-") and f.endswith(".jpg"): os.remove(os.path.join(out_dir, f))

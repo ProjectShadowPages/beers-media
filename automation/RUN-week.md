@@ -23,6 +23,16 @@ Unattended weekly run (scheduled task, Thursdays). Nobody is watching: do not as
 - Mix of famous and unusual beers and breweries from all continents, including alcohol-free beers; focus on history, place and brewing.
 - Before scheduling, check that the beer and brewery still exist under that name.
 
+## TEST: comparison/ranking Short on Fridays (Lars 21.12.2026)
+- Fridays 1, 8, 15 and 22 January 2027 only: the item of the day is a comparison or ranking instead of a single item. All other days unchanged. From 23.01.2027 plan normal items again on Fridays until Lars decides. If a run plans one of these Fridays, this section applies; if its photos or facts cannot be completed, use a normal item and log it.
+- Still exactly 5 posts that day with the same slots and times (the Short and the videos use the list video; the 4 images are cover, criterion, overview, end).
+- Build: item JSON as usual (same file prefix) plus "format": "list". No top-level "flag_file". "colours": []. "facts" = 5 entries (at least 4) in the order shown; each has "big" (year or number, max 6 characters), "head" ("<Name>, <Country>"), "body" (one sentence, max 90 characters), "flag_file" and its own "photo" with exact credit. "story" = what is compared and by which criterion, "profile" = overview list with one [label, country] pair per entry (max 5), "country" = e.g. "five countries", "short" must not repeat a hook line. Set style "bg" to "split", "align" to "center" and "big_first" to true after assign_styles.py. Length is about 30 s.
+- Order: for a ranking the strongest entry comes last, so the hook is only answered at the end.
+- Facts: name the criterion in the video and in every text (e.g. "by founding year", "by capacity"). All 5 numbers must measure the same thing and come from reliable sources, at least two per entry. "Oldest/biggest/first" only if sources clearly support it; otherwise write "5 of the oldest ..." or leave it out. The independent check verifies each entry and the order.
+- Entries may include items already shown as single items; use a new angle. All other rules (sponsors, credits, own music, no clickbait, no comment bait) stay.
+- Titles: "<number> <things>: <criterion> #shorts". Run log: mark the item with "LIST TEST". In step 1b report list Shorts separately from normal ones.
+- Goal: compare views and average view duration with normal Shorts in the evaluation on 01.02.2027.
+
 ## Steps
 1. Range: load the Metricool tools (ToolSearch), getScheduledPosts for blogId 8600577 from today to today+30 days. Let L = the last day that has posts. Plan the days L+1 up to and including the next Sunday (normally 7 days, Monday–Sunday). If L+1 is more than 10 days away, log "nothing to do" and stop. If a day before L is missing posts, fill that day too.
 1b. Learn from the numbers (Lars 17.12.2026), before picking items: getAnalyticsDataByMetrics for brandId 8600577, from = today minus 28 days, to = today, one call per network (never mix networks in one call):

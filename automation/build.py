@@ -80,7 +80,7 @@ class Club:
         self.c = json.load(open(path))
         self.out = os.path.join(ROOT, "media", self.c["slug"]); os.makedirs(self.out, exist_ok=True)
         self.acc = tuple(self.c["accent"])
-        self.flag = Image.open(commons(self.c["flag_file"], 330)).convert("RGBA")
+        self.flag = Image.open(commons(self.c["flag_file"], 330)).convert("RGBA") if self.c.get("flag_file") else None
         self.logo = Image.open(os.path.join(BASE, "logo.png")).convert("RGB")
         self.crest = Image.open(commons(self.c["logo"]["file"], 600)).convert("RGBA") if self.c.get("logo") else None
         self.cover = Image.open(commons(self.c["cover"]["file"])).convert("RGB")
@@ -103,7 +103,8 @@ class Club:
         im = darken(cover_crop(self.cover, W, H)); d = ImageDraw.Draw(im)
         m = 90 if short else 40
         self.paste_logo(im, m, m, 150 if not short else 170)
-        fl = self.flag_img(70 if not short else 80); im.paste(fl, (W - m - fl.width, m + 30))
+        if self.flag is not None:
+            fl = self.flag_img(70 if not short else 80); im.paste(fl, (W - m - fl.width, m + 30))
         f = font("ExtraBold", 104 if not short else 116)
         lines = self.c["hook"]; y = H * self.style["hook_y"] - len(lines) * f.size * 1.08 / 2
         for l in lines:
