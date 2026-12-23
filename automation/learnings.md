@@ -11,3 +11,10 @@ Findings from Metricool analytics (step 1b of RUN-week.md). Hints only while the
 
 ## Correction 2026-12-21
 - The section of 2026-12-17 says Bluesky posts with a year up front "collected the reposts". The figures are REPLIES (BKPO09), not reposts (BKPO10). Beers has 0 reposts so far.
+
+## 2026-12-23 (data 25.11.–23.12.2026, posts at least 3 days old: 8.–20.12.)
+- YouTube: 13 Shorts, 4–126 views, still no shares. Top 3: Schlenkerla "tastes of smoke" (126), Guinness "9,000-year lease" (98), Tsingtao "German roots" (95). Bottom 3: Quilmes "colours of Argentina's flag" (4), Coopers "meant to be cloudy" (7, young), Sierra Nevada "old dairy tanks" (15). Week 2 (15.–20.12.) is far below week 1 overall; Pilsner Urquell "36 barrels poured away" (42) and Castle "brewed for gold diggers" (39) led it.
+- Pattern: hooks with a hard number or a surprising origin win; design/label hooks (flag colours, cloudy look) lose. Average view duration still 1–5 s.
+- Bluesky: carousels get the few likes/replies (Sapporo 1876: 3 likes, 2 replies); video posts mostly 0; 0 reposts so far. Year-first openers keep working.
+- Pinterest: still near zero (max 6 impressions, Tusker; Westvleteren 5 + 2 video views). Too early to judge.
+- Use this week: number/"first"/disappearance hooks on slide 1 (1957 Hoegaarden, 99 % Beerlao, 1516 Windhoek), no label/colour hooks; year in the first Bluesky sentence; times unchanged.

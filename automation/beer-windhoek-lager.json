@@ -1,0 +1,110 @@
+{
+ "slug": "windhoek-lager",
+ "name": "Windhoek Lager",
+ "short": "Windhoek",
+ "city": "Windhoek",
+ "country": "Namibia",
+ "flag_file": "Flag_of_Namibia.svg",
+ "colours": [
+  [
+   0,
+   53,
+   128
+  ],
+  [
+   0,
+   149,
+   67
+  ]
+ ],
+ "accent": [
+  255,
+  206,
+  0
+ ],
+ "cover": {
+  "file": "Bière de Namibie-Windhoek Lager.jpg",
+  "credit": "Photo: Ji-Elle / Wikimedia Commons, CC BY-SA 4.0",
+  "alt": "a green bottle of Windhoek Lager standing on a metal floor",
+  "headline": "An African beer brewed to a German law from 1516"
+ },
+ "hook": [
+  "AN AFRICAN BEER",
+  "BREWED TO A",
+  "*GERMAN LAW FROM 1516"
+ ],
+ "story": {
+  "head": "Four breweries become one",
+  "body": "In 1920 Carl List and Hermann Ohlthaver bought four breweries in what is now Namibia, then South West Africa, and merged them into South West Breweries. Today the company is Namibia Breweries, and Windhoek Lager is its biggest export brand."
+ },
+ "profile": [
+  [
+   "BREWERY",
+   "Namibia Breweries"
+  ],
+  [
+   "ORIGIN",
+   "Windhoek, Namibia"
+  ],
+  [
+   "COMPANY SINCE",
+   "1920"
+  ],
+  [
+   "STYLE",
+   "Lager"
+  ],
+  [
+   "ALCOHOL",
+   "4 % ABV"
+  ]
+ ],
+ "facts": [
+  {
+   "big": "1516",
+   "head": "MALT, HOPS AND WATER",
+   "body": "Namibia Breweries says Windhoek is brewed according to the Reinheitsgebot, the German purity law of 1516, from malted barley, hops and water."
+  },
+  {
+   "big": "1900",
+   "head": "BREWING CAME WITH SETTLERS",
+   "body": "Namibia was a German colony from 1884. The first brewery was most probably the Swakopmunder Brauerei, opened in early 1900, The Namibian says."
+  },
+  {
+   "big": "1990",
+   "head": "A NEW NAME AT INDEPENDENCE",
+   "body": "When Namibia became independent in 1990, South West Breweries was renamed Namibia Breweries Limited.",
+   "photo": {
+    "file": "WHKLager1.JPG",
+    "credit": "Photo: Oshilumbu5 / Wikimedia Commons, public domain"
+   }
+  }
+ ],
+ "question": "Does your country have a beer law of its own?",
+ "music": "own-08-hardrock.mp3",
+ "sources": [
+  "https://nambrew.com/about/our-milestones/",
+  "https://nambrew.com/brands/beers/windhoek/",
+  "https://en.wikipedia.org/wiki/Namibia_Breweries_Limited",
+  "https://www.namibian.com.na/a-history-of-beer-in-namibia"
+ ],
+ "notes": "1920: four breweries (Kronen Brauerei Swakopmund, Omaruru, Klein Windhoek, Felsenkeller) per NBL milestones; Wikipedia agrees. Reinheitsgebot: NBL brand page and Wikipedia; The Namibian says it was introduced in the 1980s (not used). 4% ABV and 'biggest export brand': NBL brand page. 1990 rename: NBL + Wikipedia. Ownership (Heineken 2023 vs O&L majority) inconsistent on Wikipedia -> not stated. Launch year of the Windhoek Lager brand not found -> profile shows company year.",
+ "style": {
+  "bg": "split",
+  "align": "left",
+  "header": "logo-left",
+  "order": "facts-first",
+  "motion": "out",
+  "hook_y": 0.5,
+  "pace": 1.08,
+  "big_first": false,
+  "trans": [
+   "circleopen",
+   "fade",
+   "slideup"
+  ],
+  "nfacts": 3,
+  "fact_order": "reverse",
+  "seed": 1154
+ }
+}

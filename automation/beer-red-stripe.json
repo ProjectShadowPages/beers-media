@@ -1,0 +1,109 @@
+{
+ "slug": "red-stripe",
+ "name": "Red Stripe",
+ "short": "Red Stripe",
+ "city": "Kingston",
+ "country": "Jamaica",
+ "flag_file": "Flag_of_Jamaica.svg",
+ "colours": [
+  [
+   200,
+   16,
+   46
+  ],
+  [
+   255,
+   255,
+   255
+  ]
+ ],
+ "accent": [
+  230,
+  40,
+  55
+ ],
+ "cover": {
+  "file": "Redstripe.jpg",
+  "credit": "Photo: Granstrom / Wikimedia Commons, public domain",
+  "alt": "a squat brown bottle of Red Stripe lager with its red and white label against a grey background",
+  "headline": "Jamaica's beer started out dark and heavy"
+ },
+ "hook": [
+  "JAMAICA'S BEER",
+  "STARTED OUT",
+  "*DARK AND HEAVY"
+ ],
+ "story": {
+  "head": "A soft-drinks firm in Kingston",
+  "body": "In 1918 Eugene Desnoes and Thomas Geddes joined forces in Kingston, Jamaica, to make soft drinks. In 1928 their company, Desnoes & Geddes, brewed the first Red Stripe: not a lager yet, but a heavy, dark beer, more like an ale."
+ },
+ "profile": [
+  [
+   "BREWERY",
+   "Desnoes & Geddes (Heineken)"
+  ],
+  [
+   "ORIGIN",
+   "Kingston, Jamaica"
+  ],
+  [
+   "BREWED SINCE",
+   "1928"
+  ],
+  [
+   "STYLE",
+   "Pale lager"
+  ],
+  [
+   "ALCOHOL",
+   "4.7 % ABV"
+  ]
+ ],
+ "facts": [
+  {
+   "big": "1930s",
+   "head": "THE SWITCH TO GOLDEN LAGER",
+   "body": "In the 1930s Paul Geddes and the engineer Bill Martindale created the light, golden lager sold as Red Stripe today. Sources give 1934 or 1938."
+  },
+  {
+   "big": "2016",
+   "head": "BREWED IN JAMAICA AGAIN",
+   "body": "In 2012 Red Stripe for the US was moved to a brewery in Pennsylvania. Drinkers did not take to it, and in 2016 shipments from Jamaica began again.",
+   "photo": {
+    "file": "Red Stripe billboard Savanna-la-Mar.jpg",
+    "credit": "Photo: Gzzz / Wikimedia Commons, CC BY-SA 4.0"
+   }
+  },
+  {
+   "big": "1890s",
+   "head": "A NAMESAKE IN ILLINOIS",
+   "body": "In the 1890s a brewery in Galena, Illinois, sold a beer called Red Stripe. Whether the two are linked is disputed."
+  }
+ ],
+ "question": "Which beer from your country started out as something quite different?",
+ "music": "own-06-piano.mp3",
+ "sources": [
+  "https://past.jamaica-gleaner.com/article/news/20180709/history-desnoes-geddes",
+  "https://en.wikipedia.org/wiki/Red_Stripe",
+  "https://vinepair.com/articles/red-stripe-lager-origin-debate/"
+ ],
+ "notes": "1918 D&G (Gleaner 'joined forces', VinePair 'founded a soft drink company'); 1928 first Red Stripe 'more like an ale, heavy and dark' (Gleaner; VinePair 'strong British dark ale'). Golden lager: Gleaner 1934, VinePair 1938 -> 'in the 1930s', both years named. Wikipedia: Diageo 51% 1993, Heineken 2015, 2012 US production to Latrobe (City Brewing), back to Jamaica, first container 7 Sep 2016; 4.7% ABV. Galena link disputed (VinePair). Brand still sold by Desnoes & Geddes/Heineken.",
+ "style": {
+  "bg": "panel",
+  "align": "center",
+  "header": "logo-right",
+  "order": "profile-first",
+  "motion": "in",
+  "hook_y": 0.46,
+  "pace": 1.0,
+  "big_first": true,
+  "trans": [
+   "fade",
+   "slideleft",
+   "dissolve"
+  ],
+  "nfacts": 3,
+  "fact_order": "middle-first",
+  "seed": 1140
+ }
+}

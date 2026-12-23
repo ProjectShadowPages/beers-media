@@ -1,0 +1,111 @@
+{
+ "slug": "san-miguel",
+ "name": "San Miguel Pale Pilsen",
+ "short": "San Miguel",
+ "city": "Manila",
+ "country": "Philippines",
+ "flag_file": "Flag_of_the_Philippines.svg",
+ "colours": [
+  [
+   0,
+   56,
+   168
+  ],
+  [
+   252,
+   209,
+   22
+  ]
+ ],
+ "accent": [
+  252,
+  209,
+  22
+ ],
+ "cover": {
+  "file": "San Miguel Pale Pilsen Beer (Philippines) 01.jpg",
+  "credit": "Photo: Obsidian Soul / Wikimedia Commons, CC0",
+  "alt": "brown bottles of San Miguel Pale Pilsen standing in a fridge",
+  "headline": "Brewing in Manila with a royal grant since 1890"
+ },
+ "hook": [
+  "BREWING IN MANILA",
+  "WITH A ROYAL GRANT",
+  "*SINCE 1890"
+ ],
+ "story": {
+  "head": "A royal grant from Spain",
+  "body": "In 1890, when the Philippines was still a Spanish colony, La Fábrica de Cerveza de San Miguel opened in Manila's San Miguel district. Its founder, Enrique María Barreto de Ycaza, brewed under a royal grant from the Spanish Crown."
+ },
+ "profile": [
+  [
+   "BREWERY",
+   "San Miguel Brewery"
+  ],
+  [
+   "ORIGIN",
+   "Manila, Philippines"
+  ],
+  [
+   "BREWED SINCE",
+   "1890"
+  ],
+  [
+   "STYLE",
+   "Pale pilsner"
+  ],
+  [
+   "ALCOHOL",
+   "5 % ABV"
+  ]
+ ],
+ "facts": [
+  {
+   "big": "1914",
+   "head": "SHIPPED ACROSS ASIA",
+   "body": "By 1914, the company says, its beer was already exported to Shanghai, Hong Kong and Guam.",
+   "photo": {
+    "file": "San Miguel Pale Pilsen Advertisement 1931.jpg",
+    "credit": "Image: San Miguel Brewery advertisement, 1931 / Wikimedia Commons, public domain"
+   }
+  },
+  {
+   "big": "1953",
+   "head": "A SEPARATE SAN MIGUEL IN SPAIN",
+   "body": "The beer reached Spain in 1946. In 1953 the Spanish rights were spun off, and today Mahou San Miguel in Spain is a separate company."
+  },
+  {
+   "big": "1980s",
+   "head": "FROM BREWERY TO GOVERNMENT OFFICES",
+   "body": "The first brewery stood near Malacañang Palace. The state took over the site, and in the 1980s it became offices of the President."
+  }
+ ],
+ "question": "Which is the oldest brewery in your country?",
+ "music": "own-01-warm.mp3",
+ "sources": [
+  "https://www.sanmiguelbrewery.com/our-history/",
+  "https://en.wikipedia.org/wiki/San_Miguel_Brewery",
+  "https://en.wikipedia.org/wiki/San_Miguel_Beer",
+  "https://newsinfo.inquirer.net/821452/did-you-know-fabrica-de-cerveza-de-san-miguel/amp",
+  "https://www.theurbanroamer.com/that-brewery-named-after-a-saint-and-a-suburb/"
+ ],
+ "notes": "Royal grant: official site ('received the Royal Grant from the Spanish king') and Wikipedia ('Spanish Royal Charter'). Opening day differs (Inquirer 4 Oct 1890, Urban Roamer 29 Sep 1890) -> only the year. 1914 exports: official site. Spain 1946/1953: Wikipedia San Miguel Beer. Malacanang/New Executive Building: Inquirer + Urban Roamer. Pale Pilsen 5% ABV (Wikipedia). Brand still brewed by San Miguel Brewery Inc.",
+ "style": {
+  "bg": "blur",
+  "align": "center",
+  "header": "logo-left",
+  "order": "profile-first",
+  "motion": "panr",
+  "hook_y": 0.4,
+  "pace": 0.92,
+  "big_first": false,
+  "trans": [
+   "smoothup",
+   "fadeblack",
+   "wipeleft"
+  ],
+  "nfacts": 3,
+  "fact_order": "as-is",
+  "seed": 1147
+ }
+}

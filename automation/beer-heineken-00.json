@@ -1,0 +1,107 @@
+{
+ "slug": "heineken-00",
+ "name": "Heineken 0.0",
+ "short": "Heineken 0.0",
+ "city": "Amsterdam",
+ "country": "Netherlands",
+ "flag_file": "Flag_of_the_Netherlands.svg",
+ "colours": [
+  [
+   0,
+   120,
+   60
+  ],
+  [
+   0,
+   100,
+   190
+  ]
+ ],
+ "accent": [
+  90,
+  170,
+  235
+ ],
+ "cover": {
+  "file": "Heineken 0.0 bier.jpg",
+  "credit": "Photo: Grasmat / Wikimedia Commons, CC BY-SA 4.0",
+  "alt": "a green bottle of Heineken 0.0 next to a glass of beer by a window",
+  "headline": "Two years of work for a beer with 0.0 % alcohol"
+ },
+ "hook": [
+  "TWO YEARS OF WORK",
+  "FOR A BEER WITH",
+  "*0.0 % ALCOHOL"
+ ],
+ "story": {
+  "head": "Two years on one formula",
+  "body": "Heineken's master brewer Willem van Waesberghe said the team worked on the formula for two years. In 2017 Heineken 0.0 went on sale, first in the Netherlands, with a partly blue label."
+ },
+ "profile": [
+  [
+   "BREWER",
+   "Heineken"
+  ],
+  [
+   "ORIGIN",
+   "Netherlands"
+  ],
+  [
+   "ON SALE SINCE",
+   "2017"
+  ],
+  [
+   "STYLE",
+   "Alcohol-free lager"
+  ],
+  [
+   "ALCOHOL",
+   "0.0 %"
+  ]
+ ],
+ "facts": [
+  {
+   "big": "14",
+   "head": "14 MARKETS AT THE START",
+   "body": "From May 2017 it was sold in 14 markets, in cans, bottles and on draught."
+  },
+  {
+   "big": "0.0",
+   "head": "BREWED FROM SCRATCH",
+   "body": "Its brewer said it is brewed from scratch: simply taking the alcohol out of regular Heineken would not have given the best taste."
+  },
+  {
+   "big": "117",
+   "head": "NOW IN 117 MARKETS",
+   "body": "By 2026 it was sold in 117 markets. Heineken calls it the world's number one alcohol-free beer brand."
+  }
+ ],
+ "question": "Have you tried an alcohol-free beer that surprised you?",
+ "music": "own-06-piano.mp3",
+ "sources": [
+  "https://www.dutchnews.nl/news/2017/03/dutch-brewer-heineken-to-launch-its-first-alcohol-free-beer/",
+  "https://drinksint.com/news/fullstory.php/aid/7061/Heineken_launches_non-alcoholic_beer.html",
+  "https://www.beveragedaily.com/Article/2026/01/23/heineken-00-alcohol-free-beer-innovation-success/",
+  "https://brewsnews.com.au/alcohol-out-sugar-in-for-heineken-0-0",
+  "https://theculturetrip.com/europe/spain/articles/heres-why-this-zero-alcohol-beer-is-going-to-be-a-game-changer"
+ ],
+ "notes": "Two years: DutchNews (van Waesberghe) and BeverageDaily (about two years). Launch NL 2017 with partly blue label: DutchNews; May 2017 BeverageDaily; 14 markets: Drinks International (12 May 2017). Brewed from scratch quote: Drinks International. 117 markets + '#1 non-alcoholic beer brand' (company/BeverageDaily, Jan 2026). Exact de-alcoholisation method not disclosed (Brews News) -> not stated. No health/calorie claims.",
+ "style": {
+  "bg": "panel",
+  "align": "left",
+  "header": "logo-left",
+  "order": "facts-first",
+  "motion": "out",
+  "hook_y": 0.46,
+  "pace": 0.92,
+  "big_first": true,
+  "trans": [
+   "circleopen",
+   "fade",
+   "slideup"
+  ],
+  "nfacts": 3,
+  "fact_order": "middle-first",
+  "seed": 1182
+ }
+}

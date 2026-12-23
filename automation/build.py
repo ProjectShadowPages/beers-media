@@ -27,7 +27,7 @@ def commons(fname, width=1600):
     urls = [f"https://upload.wikimedia.org/wikipedia/commons/thumb/{md[0]}/{md[:2]}/{q}/{w}px-{q}{ext}" for w in ([width] if width in (330, 500, 960, 1280, 1920) else []) + [1280, 960]]
     urls.append(f"https://upload.wikimedia.org/wikipedia/commons/{md[0]}/{md[:2]}/{q}")
     for u in urls:
-        r = subprocess.run(["curl", "-s", "-f", "-L", "--max-time", "40", "--retry", "1", "--retry-delay", "5", "-A", UA, "-o", out, u])
+        r = subprocess.run(["curl", "-s", "-f", "-L", "--max-time", "60", "--retry", "10", "--retry-delay", "3", "--retry-all-errors", "-A", UA, "-o", out, u])
         if r.returncode == 0 and os.path.getsize(out) > 200: return out
     raise SystemExit("download failed: " + fname)
 

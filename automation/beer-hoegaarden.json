@@ -1,0 +1,110 @@
+{
+ "slug": "hoegaarden",
+ "name": "Hoegaarden",
+ "short": "Hoegaarden",
+ "city": "Hoegaarden",
+ "country": "Belgium",
+ "flag_file": "Flag_of_Belgium.svg",
+ "colours": [
+  [
+   255,
+   255,
+   255
+  ],
+  [
+   70,
+   130,
+   200
+  ]
+ ],
+ "accent": [
+  110,
+  170,
+  230
+ ],
+ "cover": {
+  "file": "HoegaardenBeer.jpg",
+  "credit": "Photo: Miguel Andrade / Wikimedia Commons, CC0",
+  "alt": "a bottle of Hoegaarden next to a cloudy, pale wheat beer in a glass",
+  "headline": "This beer style vanished from its village in 1957"
+ },
+ "hook": [
+  "THIS BEER STYLE",
+  "VANISHED",
+  "*IN 1957"
+ ],
+ "story": {
+  "head": "The last brewery closes",
+  "body": "The village of Hoegaarden was known for its white beer since the Middle Ages and had 13 breweries in the 19th century. In 1957 the last one, Tomsin, closed its doors, and white beer disappeared from the village."
+ },
+ "profile": [
+  [
+   "BREWERY",
+   "Hoegaarden Brewery (AB InBev)"
+  ],
+  [
+   "ORIGIN",
+   "Hoegaarden, Belgium"
+  ],
+  [
+   "REVIVED",
+   "1960s"
+  ],
+  [
+   "STYLE",
+   "Witbier (white beer)"
+  ],
+  [
+   "ALCOHOL",
+   "4.9 % ABV"
+  ]
+ ],
+ "facts": [
+  {
+   "big": "10",
+   "head": "TEN YEARS LATER, A MILKMAN",
+   "body": "About ten years later Pierre Celis, a local milkman, started brewing white beer again with coriander and orange peel. Sources give 1965, 1966 or 1967.",
+   "photo": {
+    "file": "Hephaestos.jpg",
+    "credit": "Photo: Hephaestos / Wikimedia Commons, CC BY-SA 3.0"
+   }
+  },
+  {
+   "big": "1985",
+   "head": "A FIRE, THEN A SALE",
+   "body": "In 1985 a fire hit his brewery, De Kluis. Interbrew helped and later bought the business. Today Hoegaarden belongs to AB InBev."
+  },
+  {
+   "big": "2007",
+   "head": "KEPT IN THE VILLAGE",
+   "body": "In 2005 InBev announced it would move brewing to Jupille. In 2007 it changed its mind and kept production in Hoegaarden."
+  }
+ ],
+ "question": "Which forgotten beer style would you bring back?",
+ "music": "own-04-lofi.mp3",
+ "sources": [
+  "https://en.wikipedia.org/wiki/Hoegaarden_Brewery",
+  "https://en.wikipedia.org/wiki/Pierre_Celis",
+  "https://www.beerandbrewing.com/dictionary/XGU2S4VosK",
+  "https://europecareers.ab-inbev.com/brands/hoegaarden"
+ ],
+ "notes": "1957 Tomsin closure: Wikipedia (both pages), Beer & Brewing, AB InBev. Revival year differs: Wikipedia Celis 19 March 1966, Beer & Brewing 1966, Wikipedia brewery 1967, AB InBev 1965 -> 'about ten years later', 'sources give 1965 or 1966'. Milkman: Beer & Brewing, AB InBev, Wikipedia. Coriander/orange peel: Beer & Brewing, AB InBev. 13 breweries 19th century: Wikipedia. Fire 1985 + Interbrew: Wikipedia, Beer & Brewing (bought outright 1990). Jupille 2005/2007: Wikipedia. 4.9%: Wikipedia. AB InBev 1445 monks story not used.",
+ "style": {
+  "bg": "panel",
+  "align": "left",
+  "header": "logo-right",
+  "order": "facts-first",
+  "motion": "panl",
+  "hook_y": 0.46,
+  "pace": 0.96,
+  "big_first": false,
+  "trans": [
+   "dissolve",
+   "smoothleft",
+   "fadeblack"
+  ],
+  "nfacts": 3,
+  "fact_order": "middle-first",
+  "seed": 1161
+ }
+}

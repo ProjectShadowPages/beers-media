@@ -1,0 +1,109 @@
+{
+ "slug": "beerlao",
+ "name": "Beerlao",
+ "short": "Beerlao",
+ "city": "Vientiane",
+ "country": "Laos",
+ "flag_file": "Flag_of_Laos.svg",
+ "colours": [
+  [
+   206,
+   17,
+   38
+  ],
+  [
+   0,
+   40,
+   104
+  ]
+ ],
+ "accent": [
+  240,
+  185,
+  40
+ ],
+ "cover": {
+  "file": "Beerlao lager.jpg",
+  "credit": "Photo: Prince Roy / Wikimedia Commons, CC BY 2.0",
+  "alt": "a bottle of Beerlao Lager next to a full glass of golden beer",
+  "headline": "One brewery, nearly 99 % of a country's beer"
+ },
+ "hook": [
+  "ONE BREWERY",
+  "NEARLY 99 % OF",
+  "*A COUNTRY'S BEER"
+ ],
+ "story": {
+  "head": "A French-Lao start",
+  "body": "In the early 1970s French and Lao businessmen founded a brewery in Vientiane, Brasseries et Glacières du Laos. After the Lao People's Democratic Republic was declared in 1975, it was nationalised. Today it is the Lao Brewery Company, maker of Beerlao."
+ },
+ "profile": [
+  [
+   "BREWERY",
+   "Lao Brewery Company"
+  ],
+  [
+   "ORIGIN",
+   "Vientiane, Laos"
+  ],
+  [
+   "FOUNDED",
+   "early 1970s"
+  ],
+  [
+   "STYLE",
+   "Rice lager"
+  ],
+  [
+   "ALCOHOL",
+   "5 % ABV"
+  ]
+ ],
+ "facts": [
+  {
+   "big": "99 %",
+   "head": "NEARLY THE WHOLE MARKET",
+   "body": "According to the company, Beerlao holds nearly 99 % of the beer market in Laos. It is brewed with locally grown rice.",
+   "photo": {
+    "file": "BEER LAO DELIVERY VIENTIANE LAOS FEB 2012 (6986909609).jpg",
+    "credit": "Photo: calflier001 / Wikimedia Commons, CC BY-SA 2.0"
+   }
+  },
+  {
+   "big": "1997",
+   "head": "FIRST EXPORTS",
+   "body": "In 1997 the brewery began exporting to eight countries, among them Australia, France, Japan, the UK and the US."
+  },
+  {
+   "big": "50 %",
+   "head": "HALF STATE, HALF CARLSBERG",
+   "body": "Since 2005 the Lao government and Carlsberg have each held 50 % of the Lao Brewery Company."
+  }
+ ],
+ "question": "Which beer is the best known in your country?",
+ "music": "own-05-upbeat.mp3",
+ "sources": [
+  "https://www.wipo.int/en/web/ip-advantage/w/stories/international-success-of-laotian-beer",
+  "https://en.wikipedia.org/wiki/Lao_Brewery_Company",
+  "https://en.wikipedia.org/wiki/Beerlao"
+ ],
+ "notes": "Founding: Wikipedia 1971, WIPO 1973 -> 'early 1970s'. BGL name: Wikipedia. 1975 nationalisation: WIPO + Wikipedia. 99%: WIPO ('nearly 99%', according to the company), Wikipedia (claimed 99% in 2008). Rice: WIPO 'Laotian rice', Wikipedia 'locally grown jasmine rice'. 1997 exports to eight countries: WIPO. 50/50 since 2005: WIPO + Wikipedia. 5% ABV Original: Wikipedia. Brand still sold (exports 2024 per Wikipedia).",
+ "style": {
+  "bg": "split",
+  "align": "center",
+  "header": "logo-left",
+  "order": "profile-first",
+  "motion": "panr",
+  "hook_y": 0.5,
+  "pace": 1.0,
+  "big_first": true,
+  "trans": [
+   "smoothup",
+   "fadeblack",
+   "wipeleft"
+  ],
+  "nfacts": 3,
+  "fact_order": "reverse",
+  "seed": 1175
+ }
+}

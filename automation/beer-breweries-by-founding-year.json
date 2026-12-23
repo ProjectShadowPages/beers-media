@@ -1,0 +1,137 @@
+{
+ "slug": "breweries-by-founding-year",
+ "name": "5 breweries by founding year",
+ "format": "list",
+ "short": "FOUNDING YEARS",
+ "city": "Europe and North America",
+ "country": "five countries",
+ "colours": [],
+ "accent": [
+  201,
+  162,
+  39
+ ],
+ "cover": {
+  "file": "Grolsch Brewery IMG 5790.jpg",
+  "credit": "Photo: FlippyFlink / Wikimedia Commons, CC BY-SA 4.0",
+  "alt": "the modern Grolsch brewery building beside a straight country road under a grey sky",
+  "headline": "5 breweries still brewing, by founding year"
+ },
+ "hook": [
+  "5 BREWERIES",
+  "STILL BREWING",
+  "*BY FOUNDING YEAR"
+ ],
+ "story": {
+  "head": "FOUNDING YEAR",
+  "body": "Five breweries that are still brewing today, ranked by the year they were founded. The oldest comes last."
+ },
+ "profile": [
+  [
+   "Yuengling",
+   "USA"
+  ],
+  [
+   "Molson",
+   "Canada"
+  ],
+  [
+   "Shepherd Neame",
+   "England"
+  ],
+  [
+   "Grolsch",
+   "Netherlands"
+  ],
+  [
+   "Stiegl",
+   "Austria"
+  ]
+ ],
+ "facts": [
+  {
+   "big": "1829",
+   "head": "Yuengling, USA",
+   "body": "Founded in Pottsville in 1829, Yuengling calls itself America's oldest brewery.",
+   "flag_file": "Flag_of_the_United_States.svg",
+   "photo": {
+    "file": "Yuengling brewery.jpg",
+    "credit": "Photo: Mredden / Wikimedia Commons, CC BY-SA 3.0"
+   }
+  },
+  {
+   "big": "1786",
+   "head": "Molson, Canada",
+   "body": "Founded in Montreal in 1786, Molson is Canada's oldest brewer; it now brews in Longueuil.",
+   "flag_file": "Flag_of_Canada_(Pantone).svg",
+   "photo": {
+    "file": "Molson Brewery, Montréal, South view 20170410 1.jpg",
+    "credit": "Photo: DXR / Wikimedia Commons, CC BY-SA 4.0"
+   }
+  },
+  {
+   "big": "1698",
+   "head": "Shepherd Neame, England",
+   "body": "Dated 1698, the Faversham brewer claims to be Britain's oldest; a rival disputes it.",
+   "flag_file": "Flag_of_England.svg",
+   "photo": {
+    "file": "Shepherd Neame Brewery - geograph.org.uk - 1728875.jpg",
+    "credit": "Photo: David Anstiss / Wikimedia Commons, CC BY-SA 2.0"
+   }
+  },
+  {
+   "big": "1615",
+   "head": "Grolsch, Netherlands",
+   "body": "Founded in Groenlo in 1615, Grolsch is now brewed near Enschede.",
+   "flag_file": "Flag_of_the_Netherlands.svg",
+   "photo": {
+    "file": "Grolsch Brewery IMG 5790.jpg",
+    "credit": "Photo: FlippyFlink / Wikimedia Commons, CC BY-SA 4.0"
+   }
+  },
+  {
+   "big": "1492",
+   "head": "Stiegl, Austria",
+   "body": "Founded in Salzburg in 1492, the year Columbus first crossed the Atlantic.",
+   "flag_file": "Flag_of_Austria.svg",
+   "photo": {
+    "file": "Flaschenturmstiegl.JPG",
+    "credit": "Photo: papa1234 / Wikimedia Commons, CC BY 3.0"
+   }
+  }
+ ],
+ "question": "Which is the oldest brewery in your country?",
+ "music": "own-07-rock.mp3",
+ "sources": [
+  "https://www.yuengling.com/our-brewery/",
+  "https://www.history.com/articles/americas-oldest-breweries-picks",
+  "https://en.wikipedia.org/wiki/Molson_Brewery",
+  "https://amp.cbc.ca/news/canada/montreal/molson-coors-montreal-1.4786227",
+  "https://www.thecanadianencyclopedia.ca/en/article/john-molson",
+  "https://en.wikipedia.org/wiki/Shepherd_Neame_Brewery",
+  "https://www.shepherdneame.co.uk/brewery/history",
+  "https://en.wikipedia.org/wiki/Grolsch_Brewery",
+  "https://www.grolsch.com/our-story",
+  "https://en.wikipedia.org/wiki/Stiegl_Brewery",
+  "https://www.salzburgerland.com/de/magazin/salzburger-bierkultur-stiegl"
+ ],
+ "notes": "LIST TEST (Friday 1 Jan 2027). Criterion: founding year (all five numbers = year the brewery was founded, per the brewery's own dating). No 'oldest in the world' claim. Shepherd Neame: official date 1698, Three Tuns (licensed 1642) also claims to be Britain's oldest -> marked disputed. Molson: Canadian Encyclopedia gives 1783 partnership / 1786 own brewery, calls it Canada's oldest; Wikipedia 1786. Grolsch: Groenlo brewery closed, brewed in Boekelo near Enschede since 2004. Stiegl: founded 1492 (Wikipedia, salzburgerland); Columbus 1492 is general knowledge.",
+ "style": {
+  "bg": "split",
+  "align": "center",
+  "header": "logo-right",
+  "order": "profile-first",
+  "motion": "in",
+  "hook_y": 0.4,
+  "pace": 1.04,
+  "big_first": true,
+  "trans": [
+   "fade",
+   "slideleft",
+   "dissolve"
+  ],
+  "nfacts": 5,
+  "fact_order": "as-is",
+  "seed": 1168
+ }
+}
