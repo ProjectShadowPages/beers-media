@@ -7,7 +7,7 @@ Every text carries "Enjoy responsibly" (YouTube and Pinterest also "Legal drinki
 **YouTube Short**
 - Title: Weihenstephaner: beer on one hill since 1040, the brewery says #shorts
 - Description:
-  Benedictine monks ran an abbey on the Weihenstephan hill in Freising, Bavaria. The brewery says beer has been brewed there since 1040 and calls itself the world's oldest brewery, but historians see the document behind the date as a forgery and Weltenburg Abbey also claims to be the oldest. Plus: state property since 1803, a university campus next door and an entry in the record book.
+  Benedictine monks ran an abbey on the Weihenstephan hill in Freising, Bavaria. The brewery says beer has been brewed there since 1040 and calls itself the world's oldest brewery, but historians see the document behind the date as a forgery and Weltenburg Abbey also claims to be the oldest. Plus: state property since 1803, a university campus around it and an entry in the record book.
   Which old brewery near you has a story worth telling?
   Photos (cropped, edited): Pansebert (CC0), Vuxi (CC BY-SA 3.0) / Wikimedia Commons – creativecommons.org/licenses/by-sa/3.0
   Slides based on CC BY-SA photos are shared under CC BY-SA 4.0.
@@ -184,7 +184,7 @@ Photo: Jamie Tubers / Wikimedia Commons, CC BY-SA 4.0
   Photo (cropped, edited): Gordito1869 (CC BY 3.0) / Wikimedia Commons
   Enjoy responsibly · Legal drinking age only
   #ambar #spain #shorts
-- Tags: Ambar 0,0, Ambar, La Zaragozana, alcohol-free beer, non-alcoholic beer, Spanish beer, Zaragoza, beer history, beers of the world
+- Tags: Ambar 0.0, Ambar, La Zaragozana, alcohol-free beer, non-alcoholic beer, Spanish beer, Zaragoza, beer history, beers of the world
 
 **Pinterest – image pin (post-1)**
 - Title: Ambar 0,0, Spain: one in seven beers drunk in Spain is alcohol-free
