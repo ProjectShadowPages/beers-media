@@ -1,0 +1,136 @@
+{
+ "slug": "beers-by-first-brew-year",
+ "name": "5 beers from 5 continents by year first brewed",
+ "format": "list",
+ "short": "FIRST BREWED",
+ "city": "Five continents",
+ "country": "five countries",
+ "colours": [],
+ "accent": [
+  201,
+  162,
+  39
+ ],
+ "cover": {
+  "file": "Pilsner-Urquell-Main-Gate.jpg",
+  "credit": "Photo: David J. Fred / Wikimedia Commons, CC BY-SA 3.0",
+  "alt": "the arched main gate of the Pilsner Urquell brewery in Plzeň",
+  "headline": "5 beers from 5 continents, by the year they were first brewed"
+ },
+ "hook": [
+  "5 BEERS FROM",
+  "5 CONTINENTS BY",
+  "*YEAR FIRST BREWED"
+ ],
+ "story": {
+  "head": "YEAR FIRST BREWED",
+  "body": "Five beers from five continents that are still brewed today, ranked by the year they were first brewed. The oldest comes last."
+ },
+ "profile": [
+  [
+   "Steinlager",
+   "New Zealand"
+  ],
+  [
+   "Corona Extra",
+   "Mexico"
+  ],
+  [
+   "Tsingtao",
+   "China"
+  ],
+  [
+   "Castle Lager",
+   "South Africa"
+  ],
+  [
+   "Pilsner Urquell",
+   "Czech Republic"
+  ]
+ ],
+ "facts": [
+  {
+   "big": "1958",
+   "head": "Steinlager, New Zealand",
+   "body": "First brewed in 1958 under the name Steinecker; renamed Steinlager in 1962.",
+   "flag_file": "Flag_of_New_Zealand.svg",
+   "photo": {
+    "file": "VOR 2011-2012 Steinlager.jpg",
+    "credit": "Photo: Grey World / Wikimedia Commons, CC BY 2.0"
+   }
+  },
+  {
+   "big": "1925",
+   "head": "Corona Extra, Mexico",
+   "body": "Born in Mexico City in 1925, the brand says, about a month after sister beer Modelo.",
+   "flag_file": "Flag_of_Mexico.svg",
+   "photo": {
+    "file": "Corona Extra bottle.jpg",
+    "credit": "Photo: Kimjon12 / Wikimedia Commons, CC BY-SA 4.0"
+   }
+  },
+  {
+   "big": "1904",
+   "head": "Tsingtao, China",
+   "body": "First served in Qingdao in December 1904 by a German-British brewery.",
+   "flag_file": "Flag_of_the_People's_Republic_of_China.svg",
+   "photo": {
+    "file": "Tsingtao Beer Museum.jpg",
+    "credit": "Photo: K.Y.K.Z.K. / Wikimedia Commons, CC BY-SA 4.0"
+   }
+  },
+  {
+   "big": "1895",
+   "head": "Castle Lager, South Africa",
+   "body": "Launched in 1895 in Johannesburg, a town built by the gold rush.",
+   "flag_file": "Flag_of_South_Africa.svg",
+   "photo": {
+    "file": "Castle Lager.jpg",
+    "credit": "Photo: Ossewa / Wikimedia Commons, CC BY 4.0"
+   }
+  },
+  {
+   "big": "1842",
+   "head": "Pilsner Urquell, Czech Republic",
+   "body": "First brewed in Plzeň in 1842 by Josef Groll: the original pilsner.",
+   "flag_file": "Flag_of_the_Czech_Republic.svg",
+   "photo": {
+    "file": "Pilsner-Urquell-Main-Gate.jpg",
+    "credit": "Photo: David J. Fred / Wikimedia Commons, CC BY-SA 3.0"
+   }
+  }
+ ],
+ "question": "Which is the oldest beer still brewed in your country?",
+ "music": "own-07-rock.mp3",
+ "sources": [
+  "https://www.steinlager.com/our-history/",
+  "https://lionco.com/who-we-are/our-history",
+  "https://corona.com/about-us",
+  "https://mexiconewsdaily.com/lifestyle/food/made-in-mexico-corona-beer-100th-anniversary-mexico/",
+  "https://thechinaproject.com/2021/12/22/the-birth-of-chinas-most-famous-beer/",
+  "https://en.wikipedia.org/wiki/Tsingtao_Brewery",
+  "https://www.sab.co.za/about-us/our-heritage",
+  "https://en.wikipedia.org/wiki/Castle_Brewery",
+  "https://www.goethe.de/ins/gb/en/kul/past/eur/erb/21259209.html",
+  "https://beerandbrewing.com/dictionary/Z78QwKUrib/pilsner-urquell/"
+ ],
+ "notes": "LIST TEST (Friday 8 Jan 2027). Criterion: year the beer was first brewed / first served (same measure for all five). All five already shown as single items (new angle: one ranking across five continents: Oceania, North America, Asia, Africa, Europe). Steinlager 1958 as Steinecker, renamed 1962 (Lion + steinlager.com). Corona: Modelo's first brewery 1925, Corona about a month after Modelo (Mexico News Daily, corona.com). Tsingtao: Germania brewery founded Aug 1903, first products served 22 Dec 1904 (China Project headline + Wikipedia); brewery founded Aug 1903, public sale New Year's Eve (The China Project); Wikipedia: founded 1903. Castle Lager 1895 (SAB heritage, Wikipedia Castle Brewery). Pilsner Urquell: first brew 1842, Josef Groll (Goethe-Institut, Craft Beer & Brewing). No 'oldest in the world' claim. Photos are the covers of the single items (licences checked then). Check 30.12.: Tsingtao 1903->1904; museum neon photo (slogan) replaced by Tsingtao Beer Museum.jpg; Corona 1925 = brand date (some sources 1926); Castle 1895 = launch of Castle Lager.",
+ "style": {
+  "bg": "split",
+  "align": "center",
+  "header": "logo-right",
+  "order": "facts-first",
+  "motion": "panl",
+  "hook_y": 0.5,
+  "pace": 0.92,
+  "big_first": true,
+  "trans": [
+   "dissolve",
+   "smoothleft",
+   "fadeblack"
+  ],
+  "nfacts": 5,
+  "fact_order": "as-is",
+  "seed": 1217
+ }
+}

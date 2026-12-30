@@ -1,0 +1,121 @@
+{
+ "slug": "bohemia-brazil",
+ "name": "Bohemia",
+ "short": "Bohemia",
+ "city": "Petrópolis",
+ "country": "Brazil",
+ "flag_file": "Flag_of_Brazil.svg",
+ "colours": [
+  [
+   0,
+   156,
+   59
+  ],
+  [
+   255,
+   223,
+   0
+  ]
+ ],
+ "accent": [
+  254,
+  221,
+  0
+ ],
+ "cover": {
+  "file": "Cervejaria Bohemia 09.jpg",
+  "credit": "Photo: Joalpe / Wikimedia Commons, CC BY-SA 4.0",
+  "alt": "copper brewing kettles in a row beside tall windows inside the Bohemia brewery in Petrópolis",
+  "headline": "Brewing since 1853 in the emperor's summer town"
+ },
+ "hook": [
+  "BREWING SINCE 1853",
+  "IN THE EMPEROR'S",
+  "*SUMMER TOWN"
+ ],
+ "story": {
+  "head": "Brazil's oldest working brewery?",
+  "body": "Bohemia dates itself to 1853 in Petrópolis, the mountain town where Emperor Pedro II spent his summers. It is often called Brazil's oldest working brewery, but historians point to earlier brewing, such as in Dutch-ruled Recife in 1640."
+ },
+ "profile": [
+  [
+   "BREWERY",
+   "Cervejaria Bohemia (Ambev)"
+  ],
+  [
+   "ORIGIN",
+   "Petrópolis, Brazil"
+  ],
+  [
+   "BREWED SINCE",
+   "1853 (brand date)"
+  ],
+  [
+   "STYLE",
+   "Pilsner lager"
+  ],
+  [
+   "ALCOHOL",
+   "5 % ABV"
+  ]
+ ],
+ "facts": [
+  {
+   "big": "1998",
+   "head": "PRODUCTION MOVED AWAY",
+   "body": "In 1998 brewing left Petrópolis for a bigger plant in São Paulo state. Ambev restarted production in the old brewery in 2011."
+  },
+  {
+   "big": "2012",
+   "head": "OLD FACTORY, NEW MUSEUM",
+   "body": "In May 2012 the old factory opened to visitors, with more than 20 interactive rooms on beer history and brewing.",
+   "photo": {
+    "file": "Cervejaria Bohemia 01.jpg",
+    "credit": "Photo: Joalpe / Wikimedia Commons, CC BY-SA 4.0"
+   }
+  },
+  {
+   "big": "2024",
+   "head": "IMPERIAL CRADLE OF BEER",
+   "body": "A federal law of 28 May 2024 named Petrópolis the 'Berço Imperial da Cerveja', the imperial cradle of beer."
+  }
+ ],
+ "question": "Which town in your country is famous for its beer history?",
+ "music": "own-05-upbeat.mp3",
+ "sources": [
+  "https://www.cnnbrasil.com.br/viagemegastronomia/viagem/petropolis-rj-ganha-titulo-de-berco-imperial-da-cerveja/",
+  "https://planalto.gov.br/ccivil_03/_ato2023-2026/2024/Lei/L14868.htm",
+  "https://www12.senado.leg.br/noticias/materias/2024/04/23/titulo-de-berco-imperial-da-cerveja-a-petropolis-segue-para-sancao",
+  "https://www.meioemensagem.com.br/marketing/bohemia-inaugura-museu-da-cerveja",
+  "https://www.panrotas.com.br/noticia-turismo/destinos/2015/05/conheca-o-tour-pela-cervejaria-bohemia-em-petropolis-_113918.html",
+  "https://gironews.com/negocios/ambev-retoma-producao-na-primeira-cervejaria-do-brasil-10514/",
+  "https://diariodorio.com/petropolis-reforca-titulo-de-capital-historica-da-cerveja-com-programacao-especial-da-bohemia-em-agosto/",
+  "https://diariodorio.com/bar-e-restaurante-bohemia-em-petropolis-encerra-as-suas-atividades/",
+  "https://www.canalrural.com.br/alem-do-agro/2026/12/24/colonos-alemaes-chegaram-em-1845-a-esta-cidade-da-serra-fluminense-que-virou-casa-de-verao-de-dom-pedro-ii-e-abriu-a-primeira-cervejaria-do-brasil/",
+  "https://www.petropolis.rj.gov.br/turispetro/materiais/Informativo%20Atrativos%20II.pdf",
+  "https://pt.wikipedia.org/wiki/Bohemia_(cerveja)",
+  "https://pt.wikipedia.org/wiki/Hist%C3%B3ria_da_cerveja_no_Brasil",
+  "https://en.wikipedia.org/wiki/Beer_in_Brazil",
+  "https://seer.ufrgs.br/Movimento/article/download/69803/47800",
+  "https://www.diffordsguide.com/beer-wine-spirits/5877/bohemia-cerveja-pilsen"
+ ],
+ "notes": "1853 in Petrópolis: CNN Brasil (2024), Meio & Mensagem (2012), Diário do Rio (Aug 2026), Petrópolis city tourism PDF, Canal Rural (Dec 2026), pt/en Wikipedia - this is the brand's/official date. 'Oldest/first' is DISPUTED: pt Wikipedia (História da cerveja no Brasil) names a Dutch brewery in Recife from 1640 and a Rio brewery from 1834; a UFRGS paper says Henrique Leiden founded the Petrópolis branch in 1854 (later sold to Henrique Kremer); en Wikipedia says Bohemia 'is claimed to be' the first Brazilian beer and is the oldest still in production -> worded as 'dates itself' / 'often called ... oldest working brewery' plus the Recife 1640 counterpoint. Founder: German-born Henrique Leiden per pt Wikipedia + UFRGS; Kremer was his heir/buyer, NOT the founder (the brief's Kremer idea is corrected) - founder kept off the slides because dates differ. Name 'Bohemia' only from 1898 (pt Wikipedia; a beer blog says the same) - not used. Pedro II summer town: Canal Rural (Dec 2026: Petrópolis became Dom Pedro II's summer residence). 1998 move to a larger Ambev/Antarctica plant in São Paulo state: pt Wikipedia only; 2011 restart of production in Petrópolis: Giro News citing Exame (20 June 2011) - corroborates that production had stopped. 2012 opening (May 2012, 7,000 m2, 20+ interactive rooms): Meio & Mensagem 4 May 2012; Panrotas 2015 (centre opened 2012); pt Wikipedia (2012 museum). Title: Lei 14.868 of 28 May 2024 (Planalto), CNN Brasil, Senado news. Ownership: Antarctica bought it in 1960 (pt Wikipedia), now Ambev (pt + en Wikipedia). 5 % ABV: Difford's Guide (Bohemia Pilsen, 5 % alc./vol.); a lower-quality Brazilian site also says 5 %. Exists Dec 2026: Diário do Rio Aug 2026 describes the Complexo Bohemia with tours/events; the on-site bar/restaurant closed 2 Sep 2025 but the brewery keeps one production line and the museum stays open (Diário do Rio, Sep 2025); brand still listed by Ambev, though consumer complaints (Reclame Aqui) mention patchy availability in some regions. Photos: Commons category 'Cervejaria Bohemia', all by Joalpe, CC BY-SA 4.0 (Jan 2019); cover 09 = copper kettles, portrait 2322x4128, no people; fact photo 01 = courtyard/entrance building, landscape 4128x2322, a few distant non-identifiable people. Could not open the official cervejariabohemia.com.br or pt Wikipedia via one blocked fetch (pt Wikipedia later read OK). No calls to drink, no health claims.",
+ "style": {
+  "bg": "blur",
+  "align": "left",
+  "header": "logo-left",
+  "order": "facts-first",
+  "motion": "out",
+  "hook_y": 0.4,
+  "pace": 1.0,
+  "big_first": true,
+  "trans": [
+   "circleopen",
+   "fade",
+   "slideup"
+  ],
+  "nfacts": 3,
+  "fact_order": "as-is",
+  "seed": 1210
+ }
+}

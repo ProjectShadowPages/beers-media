@@ -1,0 +1,113 @@
+{
+ "slug": "weihenstephan",
+ "name": "Weihenstephaner Hefeweissbier",
+ "short": "Weihenstephaner",
+ "city": "Freising",
+ "country": "Germany",
+ "flag_file": "Flag_of_Germany.svg",
+ "colours": [
+  [
+   0,
+   0,
+   0
+  ],
+  [
+   221,
+   0,
+   0
+  ]
+ ],
+ "accent": [
+  255,
+  206,
+  0
+ ],
+ "cover": {
+  "file": "Weihenstephaner Hefe Weissbier (Bayerische Staatsbrauerei Weihenstephan).jpg",
+  "credit": "Photo: Pansebert / Wikimedia Commons, CC0",
+  "alt": "a bottle of Weihenstephaner Hefe Weissbier from the Bavarian State Brewery Weihenstephan",
+  "headline": "Beer has been brewed on one hill since 1040, the brewery says"
+ },
+ "hook": [
+  "BEER ON ONE HILL",
+  "*SINCE 1040",
+  "THE BREWERY SAYS"
+ ],
+ "story": {
+  "head": "A monks' hill, a disputed date",
+  "body": "Benedictine monks ran an abbey on the Weihenstephan hill in Freising. The brewery says beer has been brewed there since 1040 and calls itself the world's oldest brewery. Historians see the document behind the date as a forgery, and Weltenburg Abbey also claims to be the oldest."
+ },
+ "profile": [
+  [
+   "BREWERY",
+   "Bavarian State Brewery Weihenstephan"
+  ],
+  [
+   "ORIGIN",
+   "Freising, Germany"
+  ],
+  [
+   "SINCE",
+   "1040 (claimed)"
+  ],
+  [
+   "STYLE",
+   "Hefeweissbier (wheat beer)"
+  ],
+  [
+   "ALCOHOL",
+   "5.4 % ABV"
+  ]
+ ],
+ "facts": [
+  {
+   "big": "1803",
+   "head": "FROM MONKS TO THE STATE",
+   "body": "When Bavaria secularised the monastery in 1803, the brewery became state property. Today the Free State of Bavaria owns it.",
+   "photo": {
+    "file": "Weihenstephaner Berg vom Domberg.jpg",
+    "credit": "Photo: Vuxi / Wikimedia Commons, CC BY-SA 3.0"
+   }
+  },
+  {
+   "big": "1930",
+   "head": "A UNIVERSITY NEXT DOOR",
+   "body": "In 1930 the Weihenstephan academy became part of today's Technical University of Munich. The brewery sits on its campus."
+  },
+  {
+   "big": "1040",
+   "head": "IN THE RECORD BOOK",
+   "body": "Guinness World Records lists Weihenstephan as the oldest working brewery, saying it was granted a brewing licence in 1040."
+  }
+ ],
+ "question": "Which old brewery near you has a story worth telling?",
+ "music": "own-04-lofi.mp3",
+ "sources": [
+  "https://www.weihenstephaner.de/en",
+  "https://en.wikipedia.org/wiki/Bayerische_Staatsbrauerei_Weihenstephan",
+  "https://www.ls.tum.de/en/ls/about-us/history/",
+  "https://www.guinnessworldrecords.com/world-records/113929-oldest-working-brewery",
+  "https://en.wikipedia.org/wiki/Weltenburg_Abbey",
+  "https://www.systembolaget.se/produkt/ol/weihenstephaner-152601/",
+  "https://www.beersofeurope.co.uk/beer/country/germany/weihenstephaner-hefe-weissbier"
+ ],
+ "notes": "1040 + 'world's oldest brewery': official weihenstephaner.de ('Since 1040 beer has been brewed on the Weihenstephan Hill in Freising. We are in fact the world's oldest brewery') -> worded as 'the brewery says'. Dispute: Wikipedia (brewery article) says the 1040 date (and the earlier-used 1146) rest on one document considered a forgery (Abbot Georg Tanner, 17th c., published 1767); Weltenburg Abbey also claims the oldest monastic brewery title (Wikipedia Weltenburg article: 'by some reckonings', since 1050, disputed by Weihenstephan) -> story says 'historians see ... as a forgery' and 'also claims'. GWR fact attributed to GWR (oldest working brewery, licence 1040 AD). Benedictine abbey: TUM history (Bishop Egilbert, 1021) + Wikipedia. 1803 secularisation: TUM + Wikipedia; state property / owned by the Free State of Bavaria: Wikipedia + official name 'Bavarian State Brewery' on weihenstephaner.de. 1930 incorporation into TU Munich (TUM: 1928-1930, Wikipedia: 1930); brewery on the campus: Wikipedia + TUM. Hefeweissbier 5.4 % ABV: Systembolaget + Beers of Europe. Existence: official site live, Wikipedia reports 2023 output (~453,000 hl) and a cellar finished July 2024; brand and brewery operate under this name in Dec 2026. Photo licences taken from the Commons API metadata (search output); file pages could not be opened visually due to Wikimedia rate limits, so cover.alt is based on the file title.",
+ "style": {
+  "bg": "blur",
+  "align": "left",
+  "header": "logo-right",
+  "order": "facts-first",
+  "motion": "panl",
+  "hook_y": 0.4,
+  "pace": 1.08,
+  "big_first": false,
+  "trans": [
+   "dissolve",
+   "smoothleft",
+   "fadeblack"
+  ],
+  "nfacts": 3,
+  "fact_order": "as-is",
+  "seed": 1189
+ }
+}

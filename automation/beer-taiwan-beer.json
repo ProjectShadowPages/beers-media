@@ -1,0 +1,114 @@
+{
+ "slug": "taiwan-beer",
+ "name": "Taiwan Beer",
+ "short": "Taiwan Beer",
+ "city": "Taipei",
+ "country": "Taiwan",
+ "flag_file": "Flag_of_the_Republic_of_China.svg",
+ "colours": [
+  [
+   254,
+   0,
+   0
+  ],
+  [
+   0,
+   0,
+   149
+  ]
+ ],
+ "accent": [
+  240,
+  185,
+  40
+ ],
+ "cover": {
+  "file": "2009-12-30 bottle of Taiwan Beer on restaurant table in Grand Hotel Taipei.jpg",
+  "credit": "Photo: takuma mori / Wikimedia Commons, CC BY 2.0",
+  "alt": "a glass bottle of Taiwan Beer on a restaurant table at the Grand Hotel in Taipei",
+  "headline": "A beer brewed with Taiwanese rice since the 1960s"
+ },
+ "hook": [
+  "BREWED WITH",
+  "*TAIWANESE RICE",
+  "SINCE THE 1960S"
+ ],
+ "story": {
+  "head": "Rice in the brew",
+  "body": "Taiwan Beer began as Takasago Beer, from a brewery built in Taipei in 1919 under Japanese rule. In the 1960s local ponlai rice was added to the brew, and the Taipei Times says this gave the beer its current flavour."
+ },
+ "profile": [
+  [
+   "BREWERY",
+   "Taiwan Tobacco and Liquor Corp."
+  ],
+  [
+   "ORIGIN",
+   "Taipei, Taiwan"
+  ],
+  [
+   "SINCE",
+   "1919 (brewery)"
+  ],
+  [
+   "STYLE",
+   "Rice lager"
+  ],
+  [
+   "ALCOHOL",
+   "4.5 % ABV (Classic)"
+  ]
+ ],
+ "facts": [
+  {
+   "big": "1919",
+   "head": "THE ONLY BREWERY",
+   "body": "Built in 1919, the Taipei brewery was the only beer factory in Taiwan under Japanese rule. It became a city historic site in 2000.",
+   "photo": {
+    "file": "建國啤酒廠 Jiangguo Brewery - panoramio.jpg",
+    "credit": "Photo: lienyuan lee / Wikimedia Commons, CC BY 3.0"
+   }
+  },
+  {
+   "big": "1946",
+   "head": "A NEW NAME",
+   "body": "After the war the new government took over the Japanese-built breweries, and Takasago Beer was renamed Taiwan Beer."
+  },
+  {
+   "big": "2002",
+   "head": "END OF THE MONOPOLY",
+   "body": "As Taiwan joined the WTO in 2002, the state alcohol monopoly ended and its bureau became the Taiwan Tobacco and Liquor Corporation."
+  }
+ ],
+ "question": "Did you know that some beers are brewed with rice?",
+ "music": "own-08-hardrock.mp3",
+ "sources": [
+  "https://www.taipeitimes.com/News/feat/archives/2020/05/17/2003736545",
+  "https://www.taipeitimes.com/News/feat/archives/2024/06/02/2003818735",
+  "https://taipeitimes.com/News/taiwan/archives/2024/04/17/2003816548",
+  "https://taipeitimes.com/News/feat/archives/2008/12/19/2003431539",
+  "https://www.taipeitimes.com/News/taiwan/archives/2025/01/03/2003829581",
+  "https://www.taiwanplus.com/shows/lifestyle/food-and-travel/506/taiwan-on-the-rocks/s1/241009014/brewed-with-rice-and-tea-an-introduction-to-beer-in-taiwan-ep1",
+  "https://en.wikipedia.org/wiki/Taiwan_Beer",
+  "https://en.wikipedia.org/wiki/Taiwan_Tobacco_and_Liquor_Corporation"
+ ],
+ "notes": "Ponlai rice added in the 1960s, giving the current flavour: Taipei Times (Han Cheung, 17 May 2020) + Wikipedia (Taiwan Beer and TTL articles); TaiwanPlus (2024) says the state brewery added rice because of a ponlai rice surplus (Wikipedia also says it lowered costs) - not used on slides. 1919 Taipei brewery, first/only beer factory in colonial Taiwan (per Ministry of Culture database), historic site 2000: Taipei Times 17 Apr 2024 + 19 Dec 2008 (built 1919) + Wikipedia (Takasago Malted Beer Co. founded 1919). Brewery names: Takasago -> Jianguo/Chien Kuo Brewery (renamed 1975 per Wikipedia), now TTL Taipei Brewery; site future disputed (culture-park plan withdrawn 2023, rezoning protests 2024) - not stated. First brew date disputed: Wikipedia Taiwan Beer says June 1920, TTL article says 1922 -> profile uses '1919 (brewery)' only. 1946 rename: year from both Wikipedia articles; Taipei Times 2020 confirms rename after the KMT takeover but gives no year -> slide body avoids naming the source of the year, big number 1946 rests on Wikipedia x2 (weakest fact; ttl.com.tw could not be fetched). 2002: Taipei Times 2 Jun 2024 (bureau became TTL in 2002; WTO entry 1 Jan 2002) + Wikipedia TTL (monopolies lasted until WTO entry; corporatised 1 July 2002). Note: foreign beer imports were already allowed from 1 Jan 1987 (Taipei Times 2024), so 'monopoly' refers to the state alcohol monopoly system, not an import ban. ABV 4.5 % Classic: Wikipedia (Gold Medal 5 %; TTL article lists Original/Gold Medal 4.5 %) - single-source-type, labelled Classic. Still exists: TTL state-owned under Ministry of Finance; Taiwan Beer pricing discussed by TTL chairman, Taipei Times 3 Jan 2025; no 2026 discontinuation found. Photos: Commons file pages checked (cover CC BY 2.0 by takuma mori, 4000x3000 landscape; brewery CC BY 3.0 by lienyuan lee via Panoramio, 2403x2438). Images could not be viewed (thumbnail host blocked), alt text based on file description. No calls to drink, no health claims.",
+ "style": {
+  "bg": "panel",
+  "align": "center",
+  "header": "logo-left",
+  "order": "profile-first",
+  "motion": "panr",
+  "hook_y": 0.46,
+  "pace": 1.04,
+  "big_first": false,
+  "trans": [
+   "smoothup",
+   "fadeblack",
+   "wipeleft"
+  ],
+  "nfacts": 3,
+  "fact_order": "middle-first",
+  "seed": 1203
+ }
+}

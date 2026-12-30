@@ -1,0 +1,111 @@
+{
+ "slug": "moosehead",
+ "name": "Moosehead Lager",
+ "short": "Moosehead",
+ "city": "Saint John",
+ "country": "Canada",
+ "flag_file": "Flag_of_Canada_(Pantone).svg",
+ "colours": [
+  [
+   216,
+   6,
+   33
+  ],
+  [
+   255,
+   255,
+   255
+  ]
+ ],
+ "accent": [
+  0,
+  120,
+  70
+ ],
+ "cover": {
+  "file": "MooseheadTruck.jpg",
+  "credit": "Photo: Raysonho @ Open Grid Scheduler / Grid Engine / Wikimedia Commons, CC0",
+  "alt": "a white delivery lorry with a green Moosehead Lager box body, parked beside a building under a blue sky",
+  "headline": "First brewed in a backyard in 1867: the story of Moosehead"
+ },
+ "hook": [
+  "FIRST BREWED IN",
+  "*A BACKYARD",
+  "IN 1867"
+ ],
+ "story": {
+  "head": "Susannah Oland's ale",
+  "body": "The brewery says Susannah Oland began brewing in her backyard in Dartmouth, Nova Scotia, and shared her October Brown Ale with the neighbours. In 1867 the family's first brewery opened there."
+ },
+ "profile": [
+  [
+   "BREWERY",
+   "Moosehead Breweries"
+  ],
+  [
+   "ORIGIN",
+   "Saint John, Canada"
+  ],
+  [
+   "SINCE",
+   "1867"
+  ],
+  [
+   "STYLE",
+   "Pale lager"
+  ],
+  [
+   "ALCOHOL",
+   "5 % ABV"
+  ]
+ ],
+ "facts": [
+  {
+   "big": "1917",
+   "head": "LOST IN AN EXPLOSION",
+   "body": "The 1917 Halifax Explosion destroyed the Olands' brewery. Susannah's son Conrad, the brewmaster, was among those killed."
+  },
+  {
+   "big": "1918",
+   "head": "A NEW START IN SAINT JOHN",
+   "body": "In 1918 the family bought the Red Ball Brewery in Saint John, New Brunswick. The company took the Moosehead name in 1947."
+  },
+  {
+   "big": "6",
+   "head": "SIX GENERATIONS",
+   "body": "The Oland family still runs it, now in its sixth generation. It calls itself Canada's oldest independent brewery."
+  }
+ ],
+ "question": "Which brewery in your country has the longest family story?",
+ "music": "own-01-warm.mp3",
+ "sources": [
+  "https://thecanadianencyclopedia.ca/en/article/moosehead",
+  "https://moosehead.ca/?p=58",
+  "https://www.cbc.ca/lite/story/1.4927052",
+  "https://amp.cbc.ca/news/canada/new-brunswick/moosehead-brewery-saint-john-canada-150-1.4124828",
+  "https://en.wikipedia.org/wiki/Moosehead_Breweries",
+  "https://www.anbl.com/moosehead-lager-8-c-45239",
+  "https://www.lcbo.com/en/moosehead-lager-911412",
+  "https://www.cp24.com/news/canada/2026/09/09/canadian-company-moosehead-breweries-hit-by-us-tariffs-alcohol-ban/",
+  "https://www.cbc.ca/lite/story/1.7636693"
+ ],
+ "notes": "Backyard + October Brown Ale: moosehead.ca (company history) and Canadian Encyclopedia (shed behind the family's Dartmouth property, old family recipe, October brown ale); CBC 2017 calls her 'a home brewer' who started her business in 1867 -> worded 'the brewery says'. First brewery name disputed: Turtle Grove Brewery (moosehead.ca, Canadian Encyclopedia) vs Army and Navy Brewery (Wikipedia) -> not named. 1917 explosion: moosehead.ca (brewery destroyed, six workers and Susannah's son Conrad killed), CBC 2018 (Army & Navy Brewery in Dartmouth destroyed, seven employees incl. brewmaster Conrad G. Oland killed), Wikipedia. Location disputed: CBC says Dartmouth, Canadian Encyclopedia says the Highland Spring Brewery in Halifax -> written only 'the Olands' brewery'; worker count differs (6 vs 7) -> not stated. 1918 Red Ball Brewery, Saint John: Canadian Encyclopedia + CBC 2018 ($31,000) + moosehead.ca; Wikipedia dates the Saint John purchase 1928 (CBC: 1928 = James Ready Brewery) -> 1918 kept, majority. Moosehead name: brand from James Ready records (1928, moosehead.ca), Moosehead Pale Ale 1931 (Wikipedia) or 1933 (Canadian Encyclopedia) -> disputed, so only the undisputed 1947 company name Moosehead Breweries Limited (CE, moosehead.ca, CBC, Wikipedia) is used; the requested '1931' was NOT used. Sixth generation, Oland family: moosehead.ca (brothers Andrew and Patrick), Canadian Encyclopedia, Wikipedia. 'Canada's oldest independent brewery': self-description used by ANBL product page and Wikipedia; CE says 'oldest family-owned brewing company in Canada'; moosehead.ca says 'last major brewery in Canada still owned by Canadians' -> worded 'It calls itself'. Molson (1786) is older but not independent - no 'oldest brewery' claim. 5 % ABV, pale lager: ANBL + LCBO. Still exists Dec 2026: CP24 9 Sep 2026 (Saint John-based Moosehead Breweries, CEO Andrew Oland); Moosehead Lager listed by LCBO/ANBL. Note: Moosehead stopped selling bottles early 2026 and moved to cans (CBC Sep 2025) - avoid bottle imagery as 'current'. PHOTO: Wikimedia API was rate-limited (429) for most of the session; only one search succeeded. Cover = MooseheadTruck.jpg (CC0 per search, 4928x3264, landscape, delivery truck with branding) - licence not re-checked on file page, alt text not verified visually; a brewery-building or glass photo would be preferable if one can be found. No fact photo.",
+ "style": {
+  "bg": "split",
+  "align": "center",
+  "header": "logo-right",
+  "order": "profile-first",
+  "motion": "in",
+  "hook_y": 0.28,
+  "pace": 0.96,
+  "big_first": false,
+  "trans": [
+   "fade",
+   "slideleft",
+   "dissolve"
+  ],
+  "nfacts": 3,
+  "fact_order": "as-is",
+  "seed": 1196
+ }
+}

@@ -1,0 +1,111 @@
+{
+ "slug": "ambar-00",
+ "name": "Ambar 0,0",
+ "short": "Ambar 0,0",
+ "city": "Zaragoza",
+ "country": "Spain",
+ "flag_file": "Flag_of_Spain.svg",
+ "colours": [
+  [
+   170,
+   21,
+   27
+  ],
+  [
+   241,
+   191,
+   0
+  ]
+ ],
+ "accent": [
+  255,
+  196,
+  0
+ ],
+ "cover": {
+  "file": "Ambar 2014 2.JPG",
+  "credit": "Photo: Gordito1869 / Wikimedia Commons, CC BY 3.0",
+  "alt": "an Ambar beer tap on the counter of a pintxos bar in San Sebastián",
+  "headline": "One in seven beers drunk in Spain is alcohol-free"
+ },
+ "hook": [
+  "1 IN 7 BEERS",
+  "DRUNK IN SPAIN",
+  "*IS ALCOHOL-FREE"
+ ],
+ "story": {
+  "head": "It began in Zaragoza",
+  "body": "In 1974 Juan Antonio Corchón, master brewer at La Zaragozana, began work on a beer without alcohol. Ambar Sin reached bars in 1976. The brewery calls it Spain's first; Cruzcampo launched its own 'Sin' the same year."
+ },
+ "profile": [
+  [
+   "BREWERY",
+   "La Zaragozana"
+  ],
+  [
+   "ORIGIN",
+   "Zaragoza, Spain"
+  ],
+  [
+   "BREWED SINCE",
+   "1976 (0,0 since 1989)"
+  ],
+  [
+   "STYLE",
+   "Alcohol-free lager"
+  ],
+  [
+   "ALCOHOL",
+   "0.0 % ABV"
+  ]
+ ],
+ "facts": [
+  {
+   "big": "1989",
+   "head": "DOWN TO 0.0 %",
+   "body": "The first Ambar Sin had a little alcohol left. In 1989 Ambar reached 0.0 %, a formula that was also certified halal."
+  },
+  {
+   "big": "1900",
+   "head": "A BREWERY FROM 1900",
+   "body": "La Zaragozana's brewery in Zaragoza opened in 1900, more than 70 years before Ambar Sin."
+  },
+  {
+   "big": "1 IN 4",
+   "head": "SPAIN LEADS EUROPE",
+   "body": "Spain's brewers say about one in four alcohol-free beers drunk in the EU is drunk in Spain."
+  }
+ ],
+ "question": "Is alcohol-free beer common where you live?",
+ "music": "own-01-warm.mp3",
+ "sources": [
+  "https://www.thebeertimes.com/en/fifty-years-non-alcoholic-beer-spain/",
+  "https://elespanol.com/invertia/empresas/distribucion/20220702/espana-paraiso-cerveza-sin-alcohol-detras-exito/684431923_0.amp.html",
+  "https://emprendedores.es/casos-de-exito/cervezas-ambar/",
+  "https://zaragoza.es/sede/portal/turismo/post/ciudad-de-la-cerveza?locale=en",
+  "https://cerveceros.org/uploads/6a4671ec7ea87__AAFF_Informe%20Socioeconomico%202025%20WEB.pdf",
+  "https://www.alimarket.es/alimentacion/noticia_amp/428646/espana-mantiene-su-puesto-de-primer-productor-y-consumidor-de-cerveza--sin-",
+  "https://spanishnewstoday.com/spain-raises-a-glass-to-non_alcoholic-beer-as-it-tops-europe-in-sales-and-production_1000229129-a.html",
+  "https://www.elcorteingles.es/supermercado/marcas/ambar-00/",
+  "https://drydrinker.com/products/ambar-0-0-tostada-alcohol-free-tostada-beer"
+ ],
+ "notes": "Hook 1 in 7 / 14 %: Cerveceros de España Informe Socioeconómico 2025 ('14% del total de cerveza consumida', 'una de cada siete cervezas ... ya es SIN'), Alimarket (Jul 2026, 14 %, 2025 data), Spanish News Today (14 % of beer sold, 2024). Note: Spanish 'sin' category includes beers under 1 % ABV, not only 0.0. 1974 start, Corchón as master brewer, 1976 launch: The Beer Times; 1976 Ambar Sin also El Español (2022) and Emprendedores. 'First in Spain' is DISPUTED: Beer Times, Emprendedores and the city of Zaragoza call it Spain's first alcohol-free beer, but El Español says Cruzcampo launched Cruzcampo Sin the same year (1976) -> worded as 'the brewery calls it Spain's first'. 1989 0.0 % + halal: Beer Times + El Español (El Español also says it was the first 0,0 on the Spanish market - not used as a claim). 1900: Zaragoza city tourism page (factory opened 1900) + Emprendedores (founded 1900, 125th anniversary). Agora ownership (independent family group, 100 % Spanish capital): Emprendedores only. 1 in 4: Cerveceros de España report citing Euromonitor 2023 data ('una de cada cuatro cervezas SIN consumidas en Europa procede de España'); Alimarket repeats it for the EU -> attributed to Spain's brewers. 0.0 % ABV: Dry Drinker (Ambar 0,0 Tostada 0.0 %); OCU product listings name 'Triple Zero 0,0%'. Still sold Dec 2026: El Corte Inglés lists the Ambar 0,0 Triple Zero range; La Zaragozana active (2026 probiotic launch reported by Alimarket/El Español). Current flagship is branded 'Ambar 0,0 Triple Zero'; its zero-sugar claim deliberately left out (no health/calorie claims). No 'for drivers' framing (Ambar's 1976 slogan about seeing double deliberately not used). PHOTO: cover is a CC BY 3.0 photo (Commons description: 'Ambar-Zapfhahn in einer Pintxos-Bar in Donostia-San Sebastian', 2014, 2736x3648) - it shows the Ambar brand, probably not the 0,0 variety; could not be viewed because Wikimedia rate-limited this session - check visually before use. No Commons photo of Ambar 0,0 or Ambar Sin was found; 'Ambar-La zaragozana.jpg' was rejected because it shows an Ambar 1900 bottle labelled 4.8 % vol. Agora ownership (one source) removed from slides.",
+ "style": {
+  "bg": "blur",
+  "align": "center",
+  "header": "logo-left",
+  "order": "profile-first",
+  "motion": "panr",
+  "hook_y": 0.4,
+  "pace": 0.96,
+  "big_first": false,
+  "trans": [
+   "smoothup",
+   "fadeblack",
+   "wipeleft"
+  ],
+  "nfacts": 3,
+  "fact_order": "as-is",
+  "seed": 1231
+ }
+}

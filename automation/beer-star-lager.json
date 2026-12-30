@@ -1,0 +1,111 @@
+{
+ "slug": "star-lager",
+ "name": "Star Lager",
+ "short": "Star",
+ "city": "Lagos",
+ "country": "Nigeria",
+ "flag_file": "Flag_of_Nigeria.svg",
+ "colours": [
+  [
+   0,
+   135,
+   81
+  ],
+  [
+   255,
+   255,
+   255
+  ]
+ ],
+ "accent": [
+  235,
+  180,
+  40
+ ],
+ "cover": {
+  "file": "Lagos Island City Scape.jpg",
+  "credit": "Photo: Jamie Tubers / Wikimedia Commons, CC BY-SA 4.0",
+  "alt": "office and apartment buildings of Lagos Island under a cloudy sky",
+  "headline": "In June 1949 the first bottle of Star rolled off the line in Lagos"
+ },
+ "hook": [
+  "JUNE 1949:",
+  "THE FIRST STAR",
+  "*ROLLS OFF IN LAGOS"
+ ],
+ "story": {
+  "head": "Nigeria's pioneer brewer",
+  "body": "Nigerian Brewery Limited was incorporated in 1946. Its brewery at Iganmu, Lagos, was built from 1947 to 1949, and in June 1949 the first bottle of Star rolled off its bottling line. Nigerian media call the company the country's pioneer brewer."
+ },
+ "profile": [
+  [
+   "BREWERY",
+   "Nigerian Breweries"
+  ],
+  [
+   "ORIGIN",
+   "Lagos, Nigeria"
+  ],
+  [
+   "BREWED SINCE",
+   "1949"
+  ],
+  [
+   "STYLE",
+   "Lager"
+  ],
+  [
+   "ALCOHOL",
+   "5.1 % ABV"
+  ]
+ ],
+ "facts": [
+  {
+   "big": "1946",
+   "head": "A COMPANY BEFORE THE BEER",
+   "body": "The company was incorporated in 1946 as Nigerian Brewery Limited, three years before its first bottle of Star."
+  },
+  {
+   "big": "9",
+   "head": "NINE BREWERIES TODAY",
+   "body": "Nigerian Breweries says it now runs nine breweries and two malting plants. It is part of the Heineken group."
+  },
+  {
+   "big": "2016",
+   "head": "FROM LAGOS TO THE USA",
+   "body": "Star is still brewed in Nigeria today. The brand says it reached the USA in 2016, starting in California, and it is sold in UK supermarkets."
+  }
+ ],
+ "question": "Which beer has been brewed in your country the longest?",
+ "music": "own-06-piano.mp3",
+ "sources": [
+  "https://nbplc.com/?p=16165",
+  "https://nbplc.com/?p=6910",
+  "https://www.thisdaylive.com/2025/01/09/appraising-nigerias-brewing-giant-at-78/",
+  "https://tribuneonlineng.com/nb-plc-seven-decades-of-resilience-in-a-turbulent-business-space",
+  "https://en.wikipedia.org/wiki/Nigerian_Breweries",
+  "https://en.wikipedia.org/wiki/STAR_Lager",
+  "https://starbeerusa.com/faq",
+  "https://groceries.morrisons.com/products/star-lager-beer/114883649",
+  "https://commons.wikimedia.org/wiki/File:1955_Advertisement_of_Star_Lager_Beer.jpg"
+ ],
+ "notes": "Hook (first bottle of Star rolled out of the Lagos brewery bottling line, June 1949): nbplc.com company profile pages (?p=16165, ?p=6910), ThisDay (Jan 2025), Wikipedia (Nigerian Breweries + STAR Lager). nbplc.com/our-history only mentions 1946, not 1949. Iganmu: Tribune ('first bottle ... from its Iganmu Plant, in Lagos, in 1949') + Wikipedia (construction at Iganmu 1947-1949). 'Pioneer': ThisDay ('the pioneer and largest brewing company in Nigeria', 'first player in the industry'), Tribune ('first indigenous brewing company') -> worded as what Nigerian media say, not 'Nigeria's first beer' (no source says first locally brewed lager outright). 1946 'Nigerian Brewery Limited': nbplc.com, ThisDay, Wikipedia (16 Nov 1946). Founding by UAC with Heineken: Wikipedia only -> left out. Nine breweries + two malting plants: nbplc.com ('the company says'); Tribune (older article) said eight -> worded as company claim. Heineken group: nbplc.com ('A member of the HEINEKEN Group') + Wikipedia (Heineken largest shareholder). ABV: 5.1 % on Morrisons product page (brewed and bottled by Nigerian Breweries, Lagos) and Star Beer USA FAQ; Nairametrics (2012) listed 5.2 % -> 5.1 % used, small variance possible by market. USA 2016/California: Star Beer USA FAQ (brand's own site). UK supermarkets: Morrisons, Tesco listings. Still exists Dec 2026: nbplc.com lists STAR ('Nation's Number 1 Beer' per the company) and the company is listed/active; Star on sale in UK/US. Not used: 1954 British Empire and Commonwealth Bottled Beer Competition win and 1960 market leadership (Wikipedia only). Cover: public-domain (PD-Nigeria) 1955 newspaper ad, 852x1286 px (below 1000 px short side); I could NOT view the image (Wikimedia 429 / thumb host blocked), so alt text is from the file description only - check visually that it is not just a logo. Fallback cover: '2011 Lagos Nigeria 5909302579.jpg' (Stefan Magdalinski, CC BY 2.0, 5184x3456, described only as 'Lagos', unseen). No free photo of a Star bottle found on Commons (search for Star lager / Nigerian Breweries; Beer of Nigeria category empty). Cover changed 30.12.: the 1955 ad contained the line \"Have another?\" (call to drink) -> Lagos Island photo.",
+ "style": {
+  "bg": "panel",
+  "align": "center",
+  "header": "logo-right",
+  "order": "profile-first",
+  "motion": "in",
+  "hook_y": 0.46,
+  "pace": 1.08,
+  "big_first": true,
+  "trans": [
+   "fade",
+   "slideleft",
+   "dissolve"
+  ],
+  "nfacts": 3,
+  "fact_order": "middle-first",
+  "seed": 1224
+ }
+}

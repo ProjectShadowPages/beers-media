@@ -18,3 +18,9 @@ Findings from Metricool analytics (step 1b of RUN-week.md). Hints only while the
 - Bluesky: carousels get the few likes/replies (Sapporo 1876: 3 likes, 2 replies); video posts mostly 0; 0 reposts so far. Year-first openers keep working.
 - Pinterest: still near zero (max 6 impressions, Tusker; Westvleteren 5 + 2 video views). Too early to judge.
 - Use this week: number/"first"/disappearance hooks on slide 1 (1957 Hoegaarden, 99 % Beerlao, 1516 Windhoek), no label/colour hooks; year in the first Bluesky sentence; times unchanged.
+
+## 2026-12-30 (data 02.12.–30.12.2026, posts at least 3 days old: 8.–27.12.)
+- YouTube: 20 Shorts, 5–132 views, 1 share in total (Corona). Top 3 unchanged: Schlenkerla "tastes of smoke" (132), Guinness "9,000-year lease" (99), Tsingtao/Westvleteren (96). Bottom 3: Quilmes "flag colours" (5), Cusqueña "bottle wears an Inca wall" (10), Singha "royal bird" (14). Week 3 (21.–27.12., Christmas) weak overall; its best was Run Wild IPA "200 brewers turned down" (48), then Corona (33).
+- Pattern holds: a hard number or an obstacle/surprise in the hook wins; label, bottle and symbol hooks (flag, Inca wall, royal bird, label) lose. Average view duration 1–8 s, best on Coopers (8 s), Carlsberg and Corona (7 s).
+- Bluesky: no likes, replies or reposts on any post since 17.12.; the few interactions all came from year-first carousels in week 1–2. Pinterest: still near zero (max 14 impressions, Tusker; 1 save, Sapporo).
+- Use this week: number/date hooks on slide 1 (1040, 1867, 1853, June 1949, "1 in 7"), no label/symbol hooks; year in the first Bluesky sentence; times unchanged (under 4 weeks of data).
